@@ -26,6 +26,7 @@ First launch creates a project-specific .venv, installs the pinned packages, dow
 | python run.py --offline | Run after setup without package or model downloads |
 | python run.py --no-browser | Start only the local server |
 | python run.py --offline --check | Repeat the checks with the installed dependencies and model |
+| python run.py --offline --evaluate | Replay 16 paraphrases and eight noise controls and print the counts |
 
 The first run needs access to PyPI and Hugging Face. Subsequent searches run locally. Source links open external websites. If the port is busy, close the previous launcher. On checksum failure, restore the named snapshot file from the same Git revision or retry from a fresh checkout. Use a clean directory rather than copying another machine's virtual environment.
 
