@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.npy binary
+*.gz binary
+*.woff2 binary
+*.png binary
+*.webp binary
+*.mp4 binary

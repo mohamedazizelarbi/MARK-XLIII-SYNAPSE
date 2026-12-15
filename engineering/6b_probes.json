@@ -1,0 +1,36 @@
+{
+  "development": {
+    "making drinking water from the sea": "desalin|seawater evaporat|clean water production",
+    "turning sunlight into electricity": "solar cell|photovoltaic|solar power",
+    "detecting fraudulent bank transactions": "fraud|money laundering",
+    "computers that recognise spoken words": "speech recognition|spoken language",
+    "smart farming": "smart farm|precision agriculture",
+    "heart attacks": "heart attack|myocardial infarction",
+    "solar panel cleaning": "solar panel cleaning|cleaning.*solar panel",
+    "battery recycling": "batter.*recycl|recycl.*batter",
+    "turning sunshine into power": "solar cell|photovoltaic|solar power",
+    "removing salt from seawater": "desalin|seawater evaporat|clean water production",
+    "predicting whether a patient has diabetes": "diabet",
+    "identifying objects in images": "object detection|image recognition"
+  },
+  "dev_noise": ["zzzznomatch","quantum unicorn logistics","research collaboration","lithium ion batteries zzznomatch","MRI zzznomatch","flying teapot archaeology","music of invisible dragons","spaceship made of noodles"],
+  "challenge": {
+    "finding cracks in bridges": "crack|bridge inspection|bridge.*damage",
+    "cars that drive themselves": "autonomous driving|self driving|autonomous vehicle",
+    "getting energy out of ocean waves": "wave energy|wave power",
+    "how to stop metal from rusting": "corrosion|rust prevention|anti rust",
+    "storing power in rechargeable cells": "rechargeable|batter(y|ies)|energy storage",
+    "how well can a person sleep at night": "sleep quality|sleep disorder|insomnia|sleep apnea",
+    "tiny plastic particles in rivers": "microplastic|nanoplastic",
+    "machines that spot tumours in scans": "(cancer|tumor|tumour|lesion).*(detect|classif|segment|imag|diagnos)|(detect|segment|diagnos|imag|classif).*(tumou?r|cancer|lesion)",
+    "recognising human feelings from faces": "facial expression|emotion recognition|facial emotion",
+    "how healthy is our city air": "air pollution|air quality|particulate matter|fine dust",
+    "counting people in a crowd": "crowd count|counting people|people counting|crowd density",
+    "making fuel by splitting water": "water splitting|hydrogen production|hydrogen evolution",
+    "when will a landslide happen": "landslide",
+    "machines learning without sharing private data": "federated learning|privacy preserving.*learning|differential privacy",
+    "cleaning sewage before it reaches rivers": "wastewater|sewage treatment|water treatment",
+    "using flying robots to monitor crops": "(drone|uav|unmanned aerial).*(crop|plant|agricultur|farm)|(crop|plant|agricultur|farm).*(drone|uav|unmanned aerial)"
+  },
+  "noise": ["qzxvbnm pwqyzf","walking castles on Saturn","lunar penguin law","unicorn based calendar engines","ancient Roman smartphone chargers","invisible piano mortgages","telepathic spreadsheet murals","dragon powered calculators"]
+}

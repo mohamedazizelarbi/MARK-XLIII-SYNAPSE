@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "source": "44540af46a16e575",
+  "years": [
+    2021,
+    2022,
+    2023,
+    2026
+  ],
+  "profiles": 11305,
+  "papers": 19528,
+  "term_lists": 1300,
+  "e5": "ffb93f3bd4047442299a41ebb6fa998a38507c52",
+  "sha256": {
+    "catalogue.json.gz": "9e94d4b341721fdb639d6f140107763a0c96c2c62f61b977864853386ebc0118",
+    "titles.npy": "30a0cf6d55dee40f746ad64c3add2ae0842e15893adb1a82e68eab6edd1c78d6"
+  }
+}

@@ -1,0 +1,13 @@
+data/
+.env*
+__pycache__/
+*.log
+*.pkl
+*.pt
+.cache/
+
+.venv/
+
+# Exports include the saved search and identifiable publication evidence.
+SYNAPSE-shortlist*.csv
+SYNAPSE-shortlist*.pdf

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Synapse · Research partner discovery with E5</title>
+<link rel="icon" href="/ui/synapse.svg"><link rel="stylesheet" href="/ui/app.css">
+<script defer src="/ui/app.js"></script><script defer src="/ui/flight.js"></script></head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header><div class="wrap top">
+<a class="brand" href="#discover"><img src="/ui/synapse.svg" width="38" height="38" alt="">Synapse</a>
+<nav aria-label="Workspace">
+ <a href="#discover" aria-current="page"><i data-icon="compass"></i>Discover</a>
+ <a href="#shortlist"><i data-icon="bookmark"></i>Shortlist <span id="savedCount" class="number" hidden></span></a>
+ <a href="#compare"><i data-icon="compare"></i>Compare <span id="compareCount" class="number" hidden></span></a>
+</nav>
+<div class="right"><span class="offline">Local index</span><button id="guide" class="ghost"><i data-icon="help"></i>How it works</button></div>
+</div></header>
+<main id="main" tabindex="-1">
+<section id="discovery" aria-labelledby="heroTitle">
+<div class="wrap hero">
+ <div class="intro">
+ <h1 id="heroTitle">Find a research partner<span>.</span></h1>
+ <p>Explore {{count}} researcher profiles with South Korean affiliations.</p>
+ <div class="searchMode">
+ <div id="modes" role="group" aria-label="Search behaviour">
+  <button type="button" data-mode="strict" aria-pressed="true"><i data-icon="filter"></i>Strict</button>
+  <button type="button" data-mode="balanced" aria-pressed="false"><i data-icon="blend"></i>Balanced</button>
+  <button type="button" data-mode="semantic" aria-pressed="false"><i data-icon="neural"></i>Semantic E5</button>
+ </div>
+ <span id="modeHint">Requires matching title words</span>
+ </div>
+ <form id="form" role="search">
+ <div class="input"><i data-icon="search"></i><input id="query" type="search" required maxlength="500" autocomplete="off" aria-label="Research topic or expertise" placeholder="Enter a topic or area of expertise" value="Machine learning"></div>
+ <div class="method" id="strictMethod"><select id="method" aria-label="Strict search method" aria-describedby="hint">
+ <option value="keyword">Keyword</option><option value="terms">Expanded terms</option>
+ <option value="bm25">BM25</option><option value="e5">E5 + filter</option>
+ <option value="fusion">BM25 + E5</option><option value="lsa">LSA</option>
+ <option value="hybrid">TF-IDF + LSA</option><option value="abstract">Abstract terms</option>
+ </select><i data-icon="down"></i></div>
+ <button class="primary" id="go" type="submit">Search <i data-icon="arrow"></i></button>
+ </form>
+ <div id="hint" class="sr"></div>
+ <div id="suggest"><span>Try</span><button id="demoE5"><i data-icon="neural"></i>Try E5 · Drinking water from the sea</button><button>Solar energy</button><button>Battery recycling</button></div>
+ </div>
+ <div class="art">
+  <button id="flights" type="button" aria-label="Tunisia South Korea — keep flights visible in both directions" aria-pressed="false" title="Show flights in both directions" disabled>
+   <img src="/ui/globe.svg" width="590" height="342" alt="">
+   <canvas width="590" height="342" aria-hidden="true"></canvas>
+ <span class="pin tun"><svg viewBox="0 0 30 20"><path fill="#e70b30" d="M0 0h30v20H0z"/><circle cx="15" cy="10" r="5" fill="white"/><circle cx="15" cy="10" r="3.7" fill="#e70b30"/><circle cx="16" cy="10" r="3" fill="white"/><path fill="#e70b30" d="m13.4 10 4.4-1.5-2.7 3.8v-4.6l2.7 3.8z"/></svg>Tunisia</span>
+ <span class="pin kor"><svg viewBox="0 0 30 20"><rect width="30" height="20" fill="white"/><g transform="rotate(34 15 10)"><circle cx="15" cy="10" r="5" fill="#ce2340"/><path d="M10 10a2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 1 5 0 5 5 0 0 1-10 0" fill="#10447e"/><path stroke="#19182a" stroke-width=".8" d="M5 7.5v5m1.3-5v5m1.3-5v5M22.4 7.5v2m0 1v2m1.3-5v2m0 1v2m1.3-5v2m0 1v2"/></g><path transform="rotate(-34 15 10)" stroke="#19182a" stroke-width=".8" d="M5 7.5v5m1.3-5v2m0 1v2m1.3-5v5M22.4 7.5v2m0 1v2m1.3-5v5m1.3-5v2m0 1v2"/></svg>South Korea</span>
+  </button>
+  <button id="motion" type="button" aria-label="Pause globe animation" title="Pause globe animation" hidden>
+   <svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M4 3h3v10H4zM9 3h3v10H9z"/><path d="M4 2l10 6-10 6z"/></svg>
+  </button>
+ </div>
+</div>
+</section>
+<div class="wrap workspace">
+ <aside id="filters" aria-label="Filter ranked results">
+  <div class="between"><h2><i data-icon="filter"></i>Filters</h2><button class="text" id="reset">Reset</button></div>
+  <label for="institution">Institution</label><div class="drop"><select id="institution"><option value="">All institutions</option></select><i data-icon="down"></i></div>
+  <label for="year">Latest matching paper</label><div class="drop"><select id="year"><option value="">Any year</option><option value="2026">2026 only</option><option value="2023">2023 or later</option><option value="2022">2022 or later</option></select><i data-icon="down"></i></div>
+  <fieldset><legend>Publication evidence</legend>
+   <label><input type="checkbox" id="repeated">2+ titles with all terms</label>
+   <label><input type="checkbox" id="joint">Joint Tunisia–Korea paper</label>
+   <label><input type="checkbox" id="orcid">ORCID listed</label>
+  </fieldset>
+  <p class="note" id="scope">Filters apply to the returned profiles.</p>
+ </aside>
+ <section class="listing" aria-labelledby="heading">
+  <div class="toolbar between"><h2 id="heading" tabindex="-1">Researchers</h2>
+  <div class="tools"><button id="mobileFilters" class="outline" aria-expanded="false" aria-controls="filters"><i data-icon="filter"></i>Filters</button>
+  <div class="drop sorting"><i data-icon="sort"></i><select id="sort" aria-label="Sort results"><option value="rank">Relevance</option><option value="recent">Latest evidence</option><option value="depth">Matching titles</option><option value="name">Name A–Z</option></select><i data-icon="down"></i></div></div>
+  </div>
+  <p id="context" hidden></p>
+  <div id="exports" hidden>
+   <button type="button" id="csv" class="outline"><i data-icon="download"></i>Export CSV</button>
+   <button type="button" id="print" class="outline"><i data-icon="print"></i>Print / Save PDF</button>
+   <button type="button" id="clearSaved" class="text">Clear shortlist</button>
+  </div>
+  <div id="status" role="status" class="sr"></div>
+  <div id="results"></div>
+  <button class="outline" id="more" hidden>Show more researchers <i data-icon="down"></i></button>
+ </section>
+</div>
+</main>
+<section id="printList" aria-label="Shortlist for printing"></section>
+<footer class="wrap"><span>OpenAlex · Publication evidence from {{years}}</span><span>Confirm current affiliation and availability before reaching out.</span></footer>
+<dialog id="modal" aria-labelledby="dialogTitle"><div class="between modalHead"><h2 id="dialogTitle"></h2><button id="close" class="square" aria-label="Close dialog"><i data-icon="close"></i></button></div><div id="body"></div></dialog>
+<div id="toast" role="status"></div>
+</body></html>

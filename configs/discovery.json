@@ -1,0 +1,21 @@
+{
+  "version": "2.0-rc.2",
+  "status": "pending_independent_review",
+  "cutoff": "2023-12-31",
+  "profile_years": [2021, 2022, 2023],
+  "min_works": 2,
+  "team_cap": 20,
+  "query_country": "TN",
+  "candidate_country": "KR",
+  "briefs_per_field": 5,
+  "fields": ["Computing", "Health informatics", "Energy"],
+  "depth": 5,
+  "reviewers": 2,
+  "grades": [0, 1, 2],
+  "baseline": "tfidf",
+  "challenger": "tfidf_lsa",
+  "lsa_weight": 0.5,
+  "lsa_dimensions": 128,
+  "seed": 42,
+  "bootstrap_draws": 10000
+}
