@@ -4,7 +4,9 @@
 
 Search 11,305 screened OpenAlex researcher profiles and 19,528 publication titles from 2021–2023 and 2026. Compare candidates, inspect their papers and save a shortlist. You do not need a publication history, an OpenAlex key or a GPU.
 
-[Résumé en français](reports/resume_fr.md) · [Technical report](docs/technical.md) · [Portfolio summary](docs/portfolio.md) · [Data and credits](docs/data.md)
+[90-second walkthrough](portfolio/SYNAPSE-walkthrough.mp4) · [One-page PDF](portfolio/SYNAPSE-portfolio.pdf) · [Résumé en français](reports/resume_fr.md) · [Technical report](docs/technical.md) · [Data and credits](docs/data.md)
+
+![SYNAPSE search interface with the Tunis to Seoul globe and three search modes](docs/interface.png)
 
 ## Run locally
 
@@ -44,4 +46,4 @@ Strict keeps title-word safeguards. Semantic E5 can return related titles withou
 
 ## Reproducibility
 
-The repository contains the screened catalogue, title vectors and application source. Setup rebuilds the local search index from this fixed snapshot. It does not recollect records from the live API, reproduce the earlier acquisition experiments or include private reviewer material. The [technical report](docs/technical.md) describes the boundaries and checks.
+The repository contains the screened catalogue, title vectors and application source. Setup rebuilds the local search index from this fixed snapshot. It does not recollect records from the live API, reproduce the earlier acquisition experiments or include private reviewer material. The [technical report](docs/technical.md) describes the boundaries and checks. A [text version of the portfolio summary](docs/portfolio.md) is also available.
