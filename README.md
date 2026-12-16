@@ -4,7 +4,7 @@
 
 Search 11,305 screened OpenAlex researcher profiles and 19,528 publication titles from 2021–2023 and 2026. Compare candidates, inspect their papers and save a shortlist. You do not need a publication history, an OpenAlex key or a GPU.
 
-[Technical report (PDF, 15 pages)](portfolio/SYNAPSE-Technical-Report.pdf) · [90-second walkthrough](portfolio/SYNAPSE-walkthrough.mp4) · [One-page PDF](portfolio/SYNAPSE-portfolio.pdf) · [Data and credits](docs/data.md)
+[Technical report (PDF, 15 pages)](portfolio/SYNAPSE-Technical-Report.pdf) · [Benchmarks and statistics](benchmarks/README.md) · [90-second walkthrough](portfolio/SYNAPSE-walkthrough.mp4) · [One-page PDF](portfolio/SYNAPSE-portfolio.pdf) · [Data and credits](docs/data.md)
 
 ![SYNAPSE search interface with the Tunis to Seoul globe and three search modes](docs/interface.png)
 
@@ -28,7 +28,9 @@ First launch creates a project-specific .venv, installs the pinned packages, dow
 | python run.py --offline | Run after setup without package or model downloads |
 | python run.py --no-browser | Start only the local server |
 | python run.py --offline --check | Repeat the checks with the installed dependencies and model |
-| python run.py --offline --evaluate | Replay 16 paraphrases and eight noise controls and print the counts |
+| python run.py --offline --evaluate | Quickly check five methods on 16 paraphrases and eight controls |
+| python run.py --offline --benchmark | Replay all ten methods and verify the report's summary and per-request counts |
+| python run.py --offline --timings | Measure warm CPU response times for the four search routes in Table 8 |
 
 The first run needs access to PyPI and Hugging Face. Subsequent searches run locally. Source links open external websites. If the port is busy, close the previous launcher. On checksum failure, restore the named snapshot file from the same Git revision or retry from a fresh checkout. Use a clean directory rather than copying another machine's virtual environment.
 
@@ -45,5 +47,9 @@ Strict keeps title-word safeguards. Semantic E5 can return related titles withou
 **Privacy.** Bookmarks store the original query, ranking and papers in this browser profile. Anyone sharing the profile can see them. Comparison selections disappear on reload. CSV and Print / Save PDF include the entire sorted shortlist. Clear bookmarks and remove downloaded files after a shared demonstration.
 
 ## Reproducibility
+
+To reproduce the comparison on page 9 of the report, run `python run.py --check` once and then `python run.py --offline --benchmark`. The full check compares ten search options on 30 standard requests, 16 paraphrases and eight artificial controls. It writes fresh results to `data/benchmarks/`. See the [reference counts](benchmarks/reference/summary.csv), [per-request results](benchmarks/reference/results.csv) and [report evidence archive](portfolio/SYNAPSE-Report-Evidence.zip).
+
+The portfolio release is complete and development is paused. These automated checks measure title evidence. Independent human evaluation remains on hold.
 
 The repository contains the screened catalogue, title vectors and application source. Setup rebuilds the local search index from this fixed snapshot. It does not recollect records from the live API, reproduce the earlier acquisition experiments or include private reviewer material. The [technical overview](docs/technical.md) explains which results the built-in evaluation reproduces. A [text version of the portfolio summary](docs/portfolio.md) is also available.

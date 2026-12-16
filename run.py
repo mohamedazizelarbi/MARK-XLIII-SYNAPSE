@@ -37,6 +37,8 @@ def main():
     tasks = parser.add_mutually_exclusive_group()
     tasks.add_argument('--check', action='store_true', help='Test every search option and exit')
     tasks.add_argument('--evaluate', action='store_true', help='Replay the public paraphrase and noise probes')
+    tasks.add_argument('--benchmark', action='store_true', help='Run all ten methods and verify the report counts')
+    tasks.add_argument('--timings', action='store_true', help='Repeat the warm CPU timing experiment')
     parser.add_argument('--no-browser', action='store_true', help='Run without opening a browser')
     parser.add_argument('--ready', action='store_true', help=argparse.SUPPRESS)
     args = parser.parse_args()
@@ -55,6 +57,12 @@ def main():
         elif args.evaluate:
             from evaluate_public import replay
             replay()
+        elif args.benchmark:
+            from benchmarks.replay import benchmark
+            benchmark()
+        elif args.timings:
+            from benchmarks.timings import measure
+            measure()
         else:
             launch(public=True, open_browser=not args.no_browser)
     return 0

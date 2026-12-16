@@ -47,11 +47,13 @@ The report compares ten options on [the public snapshot](../snapshot/manifest.js
 
 Filtered E5 and Semantic E5 use the same pretrained encoder. The Strict title rule excluded every paraphrase. Semantic E5 could surface papers without a shared keyword, although its score thresholds still withheld four lists. Independent human evaluation is on hold.
 
-## Repeat the built-in check
+## Reproduce the comparison
 
-The built-in command replays five options on the paraphrases and controls. The wider comparison on page 9 was run separately.
+Run `python run.py --check` once, then `python run.py --offline --benchmark`. The [full benchmark](../benchmarks/README.md) reruns all ten search options and checks the [summary](../benchmarks/reference/summary.csv) and [per-request counts](../benchmarks/reference/results.csv). The [evidence archive](../portfolio/SYNAPSE-Report-Evidence.zip) contains the original scripts, supporting tables, figures and checksums. Run `python run.py --offline --timings` separately for the warm CPU experiment on page 14. Times will vary by machine.
 
-Run `python run.py --check`, then `python run.py --offline --evaluate`. The second command reads the [authored probes](../engineering/6b_probes.json) separately from retrieval. For each challenge query, it checks whether at least one of the first five researchers has a lead title matching the prewritten topic expression. It also counts eight intentionally implausible controls.
+## Quick check
+
+After setup, `python run.py --offline --evaluate` replays five options on the [paraphrases and controls](../engineering/6b_probes.json). The quick and full commands use the same title rules.
 
 | Method | Challenge queries covered | Passing slots / returned slots | Controls returning results |
 |---|---:|---:|---:|

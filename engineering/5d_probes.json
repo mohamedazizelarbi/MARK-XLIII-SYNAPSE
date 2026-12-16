@@ -1,0 +1,38 @@
+{
+ "direct": {
+  "reinforcement learning":"reinforcement learning",
+  "federated learning":"federated learning",
+  "brain tumour":"brain tumou?rs?|gliomas?|glioblastomas?",
+  "colorectal cancer":"colorectal (cancer|carcinoma)s?",
+  "heart failure":"(heart|cardiac) failure",
+  "hydrogen storage":"hydrogen storage|storage of hydrogen",
+  "perovskite solar cells":"perovskite.*(solar cells?|photovoltaic)",
+  "heat pumps":"heat pumps?",
+  "water quality":"water quality",
+  "landslides":"landslides?|landslide susceptibility"
+ },
+ "abbreviation":{
+  "MRI":"magnetic resonance imaging|mri",
+  "ECG":"electrocardiogra(m|phy|phic)s?|ecg",
+  "EEG":"electroencephalogra(m|phy|phic)s?|eeg",
+  "COPD":"chronic obstructive pulmonary disease|copd",
+  "CKD":"chronic kidney disease|ckd",
+  "IoT":"internet of things|iot",
+  "UAV":"unmanned aerial vehicles?|uavs?|drones?",
+  "NLP":"natural language processing",
+  "CFD":"computational fluid dynamics|cfd",
+  "OLED":"organic light emitting diodes?|oleds?"
+ },
+ "brief":{
+  "I need someone working on heart attacks":"myocardial infarctions?|heart attacks?",
+  "Find a collaborator for chronic kidney disease":"chronic kidney disease|ckd",
+  "Researchers studying obstructive sleep apnoea":"obstructive sleep apn(o)?ea|osa",
+  "I need expertise in natural language processing":"natural language processing",
+  "Who works on unmanned aerial vehicles":"unmanned aerial vehicles?|uavs?|drones?",
+  "Looking for experts on lithium ion batteries":"(lithium|li) ion batter(y|ies)|libs?",
+  "Research on organic light emitting diodes":"organic light emitting diodes?|oleds?",
+  "I need help with carbon dioxide reduction":"(co2|carbon dioxide).*reduction|reduction of (co2|carbon dioxide)",
+  "Who studies district heating":"district heating",
+  "Seeking a collaborator on membrane filtration":"membrane filtration|ultrafiltration|nanofiltration"
+ }
+}

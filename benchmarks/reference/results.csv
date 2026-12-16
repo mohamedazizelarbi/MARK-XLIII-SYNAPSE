@@ -1,0 +1,577 @@
+﻿group,query,method,returned,passed,unique,covered,no_overlap,first
+direct,reinforcement learning,keyword,5,5,5,1,0,1
+direct,reinforcement learning,bm25,5,5,5,1,0,1
+direct,reinforcement learning,terms,5,5,5,1,0,1
+direct,reinforcement learning,lsa,5,5,5,1,0,1
+direct,reinforcement learning,hybrid,5,5,5,1,0,1
+direct,reinforcement learning,abstract,5,5,5,1,0,1
+direct,reinforcement learning,e5,5,5,5,1,0,1
+direct,reinforcement learning,fusion,5,5,5,1,0,1
+direct,reinforcement learning,semantic,5,5,4,1,0,1
+direct,reinforcement learning,balanced,5,5,5,1,0,1
+direct,federated learning,keyword,5,5,5,1,0,1
+direct,federated learning,bm25,5,5,5,1,0,1
+direct,federated learning,terms,5,5,5,1,0,1
+direct,federated learning,lsa,5,5,5,1,0,1
+direct,federated learning,hybrid,5,5,5,1,0,1
+direct,federated learning,abstract,5,5,5,1,0,1
+direct,federated learning,e5,5,5,5,1,0,1
+direct,federated learning,fusion,5,5,5,1,0,1
+direct,federated learning,semantic,5,5,3,1,0,1
+direct,federated learning,balanced,5,5,5,1,0,1
+direct,brain tumour,keyword,0,0,0,0,0,0
+direct,brain tumour,bm25,0,0,0,0,0,0
+direct,brain tumour,terms,5,5,4,1,0,1
+direct,brain tumour,lsa,0,0,0,0,0,0
+direct,brain tumour,hybrid,0,0,0,0,0,0
+direct,brain tumour,abstract,0,0,0,0,0,0
+direct,brain tumour,e5,0,0,0,0,0,0
+direct,brain tumour,fusion,0,0,0,0,0,0
+direct,brain tumour,semantic,5,3,3,1,1,1
+direct,brain tumour,balanced,5,3,3,1,1,1
+direct,colorectal cancer,keyword,5,5,5,1,0,1
+direct,colorectal cancer,bm25,5,5,5,1,0,1
+direct,colorectal cancer,terms,5,5,5,1,0,1
+direct,colorectal cancer,lsa,5,5,5,1,0,1
+direct,colorectal cancer,hybrid,5,5,5,1,0,1
+direct,colorectal cancer,abstract,5,5,5,1,0,1
+direct,colorectal cancer,e5,5,5,5,1,0,1
+direct,colorectal cancer,fusion,5,5,5,1,0,1
+direct,colorectal cancer,semantic,5,4,4,1,0,1
+direct,colorectal cancer,balanced,5,5,5,1,0,1
+direct,heart failure,keyword,5,5,5,1,0,1
+direct,heart failure,bm25,5,5,5,1,0,1
+direct,heart failure,terms,5,5,5,1,0,1
+direct,heart failure,lsa,5,5,5,1,0,1
+direct,heart failure,hybrid,5,5,5,1,0,1
+direct,heart failure,abstract,5,5,5,1,0,1
+direct,heart failure,e5,5,5,5,1,0,1
+direct,heart failure,fusion,5,5,5,1,0,1
+direct,heart failure,semantic,5,5,5,1,0,1
+direct,heart failure,balanced,5,5,5,1,0,1
+direct,hydrogen storage,keyword,5,5,5,1,0,1
+direct,hydrogen storage,bm25,5,5,5,1,0,1
+direct,hydrogen storage,terms,5,5,5,1,0,1
+direct,hydrogen storage,lsa,5,5,5,1,0,1
+direct,hydrogen storage,hybrid,5,5,5,1,0,1
+direct,hydrogen storage,abstract,5,5,5,1,0,1
+direct,hydrogen storage,e5,5,5,5,1,0,1
+direct,hydrogen storage,fusion,5,5,5,1,0,1
+direct,hydrogen storage,semantic,5,5,3,1,0,1
+direct,hydrogen storage,balanced,5,5,5,1,0,1
+direct,perovskite solar cells,keyword,5,5,5,1,0,1
+direct,perovskite solar cells,bm25,5,5,5,1,0,1
+direct,perovskite solar cells,terms,5,5,5,1,0,1
+direct,perovskite solar cells,lsa,5,5,5,1,0,1
+direct,perovskite solar cells,hybrid,5,5,5,1,0,1
+direct,perovskite solar cells,abstract,5,5,5,1,0,1
+direct,perovskite solar cells,e5,5,5,5,1,0,1
+direct,perovskite solar cells,fusion,5,5,5,1,0,1
+direct,perovskite solar cells,semantic,5,5,5,1,0,1
+direct,perovskite solar cells,balanced,5,5,5,1,0,1
+direct,heat pumps,keyword,5,5,5,1,0,1
+direct,heat pumps,bm25,5,5,5,1,0,1
+direct,heat pumps,terms,5,5,5,1,0,1
+direct,heat pumps,lsa,5,5,5,1,0,1
+direct,heat pumps,hybrid,5,5,5,1,0,1
+direct,heat pumps,abstract,5,5,5,1,0,1
+direct,heat pumps,e5,5,5,5,1,0,1
+direct,heat pumps,fusion,5,5,5,1,0,1
+direct,heat pumps,semantic,5,5,5,1,0,1
+direct,heat pumps,balanced,5,5,5,1,0,1
+direct,water quality,keyword,5,5,5,1,0,1
+direct,water quality,bm25,5,5,5,1,0,1
+direct,water quality,terms,5,5,5,1,0,1
+direct,water quality,lsa,5,5,5,1,0,1
+direct,water quality,hybrid,5,5,5,1,0,1
+direct,water quality,abstract,5,5,5,1,0,1
+direct,water quality,e5,5,5,5,1,0,1
+direct,water quality,fusion,5,5,5,1,0,1
+direct,water quality,semantic,5,3,3,1,0,1
+direct,water quality,balanced,5,5,5,1,0,1
+direct,landslides,keyword,0,0,0,0,0,0
+direct,landslides,bm25,0,0,0,0,0,0
+direct,landslides,terms,5,5,5,1,0,1
+direct,landslides,lsa,0,0,0,0,0,0
+direct,landslides,hybrid,0,0,0,0,0,0
+direct,landslides,abstract,0,0,0,0,0,0
+direct,landslides,e5,5,5,3,1,0,1
+direct,landslides,fusion,5,5,3,1,0,1
+direct,landslides,semantic,5,5,2,1,0,1
+direct,landslides,balanced,5,5,3,1,0,1
+abbreviation,MRI,keyword,5,5,5,1,0,1
+abbreviation,MRI,bm25,5,5,5,1,0,1
+abbreviation,MRI,terms,5,5,5,1,0,1
+abbreviation,MRI,lsa,5,5,5,1,0,1
+abbreviation,MRI,hybrid,5,5,5,1,0,1
+abbreviation,MRI,abstract,5,5,5,1,0,1
+abbreviation,MRI,e5,5,5,5,1,0,1
+abbreviation,MRI,fusion,5,5,5,1,0,1
+abbreviation,MRI,semantic,5,5,5,1,1,1
+abbreviation,MRI,balanced,5,5,5,1,1,1
+abbreviation,ECG,keyword,5,5,5,1,0,1
+abbreviation,ECG,bm25,5,5,5,1,0,1
+abbreviation,ECG,terms,5,5,5,1,0,1
+abbreviation,ECG,lsa,5,5,5,1,0,1
+abbreviation,ECG,hybrid,5,5,5,1,0,1
+abbreviation,ECG,abstract,5,5,5,1,0,1
+abbreviation,ECG,e5,5,5,5,1,0,1
+abbreviation,ECG,fusion,5,5,5,1,0,1
+abbreviation,ECG,semantic,5,4,3,1,0,1
+abbreviation,ECG,balanced,5,5,5,1,0,1
+abbreviation,EEG,keyword,5,5,5,1,0,1
+abbreviation,EEG,bm25,5,5,5,1,0,1
+abbreviation,EEG,terms,5,5,5,1,0,1
+abbreviation,EEG,lsa,5,5,5,1,0,1
+abbreviation,EEG,hybrid,5,5,5,1,0,1
+abbreviation,EEG,abstract,5,5,5,1,0,1
+abbreviation,EEG,e5,5,5,5,1,0,1
+abbreviation,EEG,fusion,5,5,5,1,0,1
+abbreviation,EEG,semantic,5,5,3,1,0,1
+abbreviation,EEG,balanced,5,5,5,1,0,1
+abbreviation,COPD,keyword,5,5,5,1,0,1
+abbreviation,COPD,bm25,5,5,5,1,0,1
+abbreviation,COPD,terms,5,5,5,1,0,1
+abbreviation,COPD,lsa,5,5,5,1,0,1
+abbreviation,COPD,hybrid,5,5,5,1,0,1
+abbreviation,COPD,abstract,5,5,5,1,0,1
+abbreviation,COPD,e5,5,5,5,1,0,1
+abbreviation,COPD,fusion,5,5,5,1,0,1
+abbreviation,COPD,semantic,5,5,5,1,0,1
+abbreviation,COPD,balanced,5,5,5,1,0,1
+abbreviation,CKD,keyword,5,5,5,1,0,1
+abbreviation,CKD,bm25,5,5,5,1,0,1
+abbreviation,CKD,terms,5,5,5,1,0,1
+abbreviation,CKD,lsa,5,5,5,1,0,1
+abbreviation,CKD,hybrid,5,5,5,1,0,1
+abbreviation,CKD,abstract,5,5,5,1,0,1
+abbreviation,CKD,e5,5,5,5,1,0,1
+abbreviation,CKD,fusion,5,5,5,1,0,1
+abbreviation,CKD,semantic,0,0,0,0,0,0
+abbreviation,CKD,balanced,5,5,5,1,1,1
+abbreviation,IoT,keyword,5,5,5,1,0,1
+abbreviation,IoT,bm25,5,5,5,1,0,1
+abbreviation,IoT,terms,5,5,5,1,0,1
+abbreviation,IoT,lsa,5,5,5,1,0,1
+abbreviation,IoT,hybrid,5,5,5,1,0,1
+abbreviation,IoT,abstract,5,5,5,1,0,1
+abbreviation,IoT,e5,5,5,5,1,0,1
+abbreviation,IoT,fusion,5,5,5,1,0,1
+abbreviation,IoT,semantic,5,4,4,1,0,1
+abbreviation,IoT,balanced,5,5,5,1,0,1
+abbreviation,UAV,keyword,5,5,5,1,0,1
+abbreviation,UAV,bm25,5,5,5,1,0,1
+abbreviation,UAV,terms,5,5,5,1,0,1
+abbreviation,UAV,lsa,5,5,5,1,0,1
+abbreviation,UAV,hybrid,5,5,5,1,0,1
+abbreviation,UAV,abstract,5,5,5,1,0,1
+abbreviation,UAV,e5,5,5,5,1,0,1
+abbreviation,UAV,fusion,5,5,5,1,0,1
+abbreviation,UAV,semantic,0,0,0,0,0,0
+abbreviation,UAV,balanced,5,5,5,1,1,1
+abbreviation,NLP,keyword,0,0,0,0,0,0
+abbreviation,NLP,bm25,0,0,0,0,0,0
+abbreviation,NLP,terms,0,0,0,0,0,0
+abbreviation,NLP,lsa,0,0,0,0,0,0
+abbreviation,NLP,hybrid,0,0,0,0,0,0
+abbreviation,NLP,abstract,0,0,0,0,0,0
+abbreviation,NLP,e5,0,0,0,0,0,0
+abbreviation,NLP,fusion,0,0,0,0,0,0
+abbreviation,NLP,semantic,0,0,0,0,0,0
+abbreviation,NLP,balanced,0,0,0,0,0,0
+abbreviation,CFD,keyword,5,5,5,1,0,1
+abbreviation,CFD,bm25,5,5,5,1,0,1
+abbreviation,CFD,terms,5,5,5,1,0,1
+abbreviation,CFD,lsa,5,5,5,1,0,1
+abbreviation,CFD,hybrid,5,5,5,1,0,1
+abbreviation,CFD,abstract,5,5,5,1,0,1
+abbreviation,CFD,e5,5,5,5,1,0,1
+abbreviation,CFD,fusion,5,5,5,1,0,1
+abbreviation,CFD,semantic,0,0,0,0,0,0
+abbreviation,CFD,balanced,5,5,5,1,0,1
+abbreviation,OLED,keyword,5,5,5,1,0,1
+abbreviation,OLED,bm25,5,5,5,1,0,1
+abbreviation,OLED,terms,5,5,5,1,0,1
+abbreviation,OLED,lsa,5,5,5,1,0,1
+abbreviation,OLED,hybrid,5,5,5,1,0,1
+abbreviation,OLED,abstract,5,5,5,1,0,1
+abbreviation,OLED,e5,5,5,5,1,0,1
+abbreviation,OLED,fusion,5,5,5,1,0,1
+abbreviation,OLED,semantic,2,2,2,1,0,1
+abbreviation,OLED,balanced,5,5,5,1,0,1
+brief,I need someone working on heart attacks,keyword,0,0,0,0,0,0
+brief,I need someone working on heart attacks,bm25,0,0,0,0,0,0
+brief,I need someone working on heart attacks,terms,5,5,5,1,0,1
+brief,I need someone working on heart attacks,lsa,0,0,0,0,0,0
+brief,I need someone working on heart attacks,hybrid,0,0,0,0,0,0
+brief,I need someone working on heart attacks,abstract,0,0,0,0,0,0
+brief,I need someone working on heart attacks,e5,0,0,0,0,0,0
+brief,I need someone working on heart attacks,fusion,0,0,0,0,0,0
+brief,I need someone working on heart attacks,semantic,0,0,0,0,0,0
+brief,I need someone working on heart attacks,balanced,5,5,5,1,1,1
+brief,Find a collaborator for chronic kidney disease,keyword,5,5,5,1,0,1
+brief,Find a collaborator for chronic kidney disease,bm25,5,5,5,1,0,1
+brief,Find a collaborator for chronic kidney disease,terms,5,5,5,1,0,1
+brief,Find a collaborator for chronic kidney disease,lsa,5,5,5,1,0,1
+brief,Find a collaborator for chronic kidney disease,hybrid,5,5,5,1,0,1
+brief,Find a collaborator for chronic kidney disease,abstract,5,5,5,1,0,1
+brief,Find a collaborator for chronic kidney disease,e5,5,5,5,1,0,1
+brief,Find a collaborator for chronic kidney disease,fusion,5,5,5,1,0,1
+brief,Find a collaborator for chronic kidney disease,semantic,1,1,1,1,1,1
+brief,Find a collaborator for chronic kidney disease,balanced,5,5,5,1,1,1
+brief,Researchers studying obstructive sleep apnoea,keyword,0,0,0,0,0,0
+brief,Researchers studying obstructive sleep apnoea,bm25,0,0,0,0,0,0
+brief,Researchers studying obstructive sleep apnoea,terms,5,5,5,1,0,1
+brief,Researchers studying obstructive sleep apnoea,lsa,0,0,0,0,0,0
+brief,Researchers studying obstructive sleep apnoea,hybrid,0,0,0,0,0,0
+brief,Researchers studying obstructive sleep apnoea,abstract,0,0,0,0,0,0
+brief,Researchers studying obstructive sleep apnoea,e5,0,0,0,0,0,0
+brief,Researchers studying obstructive sleep apnoea,fusion,0,0,0,0,0,0
+brief,Researchers studying obstructive sleep apnoea,semantic,5,3,3,1,0,1
+brief,Researchers studying obstructive sleep apnoea,balanced,5,4,4,1,0,1
+brief,I need expertise in natural language processing,keyword,5,5,2,1,0,1
+brief,I need expertise in natural language processing,bm25,5,5,2,1,0,1
+brief,I need expertise in natural language processing,terms,5,5,2,1,0,1
+brief,I need expertise in natural language processing,lsa,5,5,2,1,0,1
+brief,I need expertise in natural language processing,hybrid,5,5,2,1,0,1
+brief,I need expertise in natural language processing,abstract,5,5,2,1,0,1
+brief,I need expertise in natural language processing,e5,5,5,2,1,0,1
+brief,I need expertise in natural language processing,fusion,5,5,2,1,0,1
+brief,I need expertise in natural language processing,semantic,0,0,0,0,0,0
+brief,I need expertise in natural language processing,balanced,5,5,2,1,0,1
+brief,Who works on unmanned aerial vehicles,keyword,5,5,5,1,0,1
+brief,Who works on unmanned aerial vehicles,bm25,5,5,5,1,0,1
+brief,Who works on unmanned aerial vehicles,terms,5,5,5,1,0,1
+brief,Who works on unmanned aerial vehicles,lsa,5,5,5,1,0,1
+brief,Who works on unmanned aerial vehicles,hybrid,5,5,5,1,0,1
+brief,Who works on unmanned aerial vehicles,abstract,5,5,5,1,0,1
+brief,Who works on unmanned aerial vehicles,e5,5,5,5,1,0,1
+brief,Who works on unmanned aerial vehicles,fusion,5,5,5,1,0,1
+brief,Who works on unmanned aerial vehicles,semantic,0,0,0,0,0,0
+brief,Who works on unmanned aerial vehicles,balanced,5,5,5,1,0,1
+brief,Looking for experts on lithium ion batteries,keyword,5,5,5,1,0,1
+brief,Looking for experts on lithium ion batteries,bm25,5,5,5,1,0,1
+brief,Looking for experts on lithium ion batteries,terms,5,5,5,1,0,1
+brief,Looking for experts on lithium ion batteries,lsa,5,5,5,1,0,1
+brief,Looking for experts on lithium ion batteries,hybrid,5,5,5,1,0,1
+brief,Looking for experts on lithium ion batteries,abstract,5,5,5,1,0,1
+brief,Looking for experts on lithium ion batteries,e5,5,5,5,1,0,1
+brief,Looking for experts on lithium ion batteries,fusion,5,5,5,1,0,1
+brief,Looking for experts on lithium ion batteries,semantic,5,2,2,1,0,0
+brief,Looking for experts on lithium ion batteries,balanced,5,3,3,1,0,1
+brief,Research on organic light emitting diodes,keyword,5,5,5,1,0,1
+brief,Research on organic light emitting diodes,bm25,5,5,5,1,0,1
+brief,Research on organic light emitting diodes,terms,5,5,5,1,0,1
+brief,Research on organic light emitting diodes,lsa,5,5,5,1,0,1
+brief,Research on organic light emitting diodes,hybrid,5,5,5,1,0,1
+brief,Research on organic light emitting diodes,abstract,5,5,5,1,0,1
+brief,Research on organic light emitting diodes,e5,5,5,5,1,0,1
+brief,Research on organic light emitting diodes,fusion,5,5,5,1,0,1
+brief,Research on organic light emitting diodes,semantic,5,5,5,1,0,1
+brief,Research on organic light emitting diodes,balanced,5,5,5,1,0,1
+brief,I need help with carbon dioxide reduction,keyword,5,3,1,1,0,1
+brief,I need help with carbon dioxide reduction,bm25,5,3,1,1,0,1
+brief,I need help with carbon dioxide reduction,terms,5,4,4,1,0,1
+brief,I need help with carbon dioxide reduction,lsa,5,3,1,1,0,1
+brief,I need help with carbon dioxide reduction,hybrid,5,3,1,1,0,1
+brief,I need help with carbon dioxide reduction,abstract,5,3,1,1,0,1
+brief,I need help with carbon dioxide reduction,e5,5,3,1,1,0,0
+brief,I need help with carbon dioxide reduction,fusion,5,3,1,1,0,1
+brief,I need help with carbon dioxide reduction,semantic,5,0,0,0,0,0
+brief,I need help with carbon dioxide reduction,balanced,5,1,1,1,0,0
+brief,Who studies district heating,keyword,0,0,0,0,0,0
+brief,Who studies district heating,bm25,0,0,0,0,0,0
+brief,Who studies district heating,terms,0,0,0,0,0,0
+brief,Who studies district heating,lsa,0,0,0,0,0,0
+brief,Who studies district heating,hybrid,0,0,0,0,0,0
+brief,Who studies district heating,abstract,0,0,0,0,0,0
+brief,Who studies district heating,e5,0,0,0,0,0,0
+brief,Who studies district heating,fusion,0,0,0,0,0,0
+brief,Who studies district heating,semantic,0,0,0,0,0,0
+brief,Who studies district heating,balanced,0,0,0,0,0,0
+brief,Seeking a collaborator on membrane filtration,keyword,0,0,0,0,0,0
+brief,Seeking a collaborator on membrane filtration,bm25,0,0,0,0,0,0
+brief,Seeking a collaborator on membrane filtration,terms,0,0,0,0,0,0
+brief,Seeking a collaborator on membrane filtration,lsa,0,0,0,0,0,0
+brief,Seeking a collaborator on membrane filtration,hybrid,0,0,0,0,0,0
+brief,Seeking a collaborator on membrane filtration,abstract,0,0,0,0,0,0
+brief,Seeking a collaborator on membrane filtration,e5,0,0,0,0,0,0
+brief,Seeking a collaborator on membrane filtration,fusion,0,0,0,0,0,0
+brief,Seeking a collaborator on membrane filtration,semantic,0,0,0,0,0,0
+brief,Seeking a collaborator on membrane filtration,balanced,0,0,0,0,0,0
+development,making drinking water from the sea,keyword,0,0,0,0,0,0
+development,making drinking water from the sea,semantic,2,2,1,1,0,1
+development,making drinking water from the sea,balanced,2,2,1,1,0,1
+development,turning sunlight into electricity,keyword,0,0,0,0,0,0
+development,turning sunlight into electricity,semantic,5,3,3,1,1,1
+development,turning sunlight into electricity,balanced,5,3,3,1,1,1
+development,detecting fraudulent bank transactions,keyword,0,0,0,0,0,0
+development,detecting fraudulent bank transactions,semantic,4,4,2,1,1,1
+development,detecting fraudulent bank transactions,balanced,4,4,2,1,1,1
+development,computers that recognise spoken words,keyword,0,0,0,0,0,0
+development,computers that recognise spoken words,semantic,5,1,1,1,1,0
+development,computers that recognise spoken words,balanced,5,1,1,1,1,0
+development,smart farming,keyword,1,1,1,1,0,1
+development,smart farming,semantic,4,4,2,1,0,1
+development,smart farming,balanced,5,5,3,1,0,1
+development,heart attacks,keyword,0,0,0,0,0,0
+development,heart attacks,semantic,5,0,0,0,0,0
+development,heart attacks,balanced,5,2,2,1,1,0
+development,solar panel cleaning,keyword,2,2,2,1,0,1
+development,solar panel cleaning,semantic,1,1,1,1,0,1
+development,solar panel cleaning,balanced,2,2,2,1,0,1
+development,battery recycling,keyword,3,3,2,1,0,1
+development,battery recycling,semantic,5,5,5,1,0,1
+development,battery recycling,balanced,5,5,5,1,0,1
+development,turning sunshine into power,keyword,0,0,0,0,0,0
+development,turning sunshine into power,semantic,0,0,0,0,0,0
+development,turning sunshine into power,balanced,0,0,0,0,0,0
+development,removing salt from seawater,keyword,0,0,0,0,0,0
+development,removing salt from seawater,semantic,0,0,0,0,0,0
+development,removing salt from seawater,balanced,0,0,0,0,0,0
+development,predicting whether a patient has diabetes,keyword,0,0,0,0,0,0
+development,predicting whether a patient has diabetes,semantic,5,5,5,1,1,1
+development,predicting whether a patient has diabetes,balanced,5,5,5,1,1,1
+development,identifying objects in images,keyword,0,0,0,0,0,0
+development,identifying objects in images,semantic,5,3,2,1,0,1
+development,identifying objects in images,balanced,5,3,2,1,0,1
+challenge,finding cracks in bridges,keyword,0,0,0,0,0,0
+challenge,finding cracks in bridges,bm25,0,0,0,0,0,0
+challenge,finding cracks in bridges,terms,0,0,0,0,0,0
+challenge,finding cracks in bridges,lsa,0,0,0,0,0,0
+challenge,finding cracks in bridges,hybrid,0,0,0,0,0,0
+challenge,finding cracks in bridges,abstract,0,0,0,0,0,0
+challenge,finding cracks in bridges,e5,0,0,0,0,0,0
+challenge,finding cracks in bridges,fusion,0,0,0,0,0,0
+challenge,finding cracks in bridges,semantic,2,2,1,1,0,1
+challenge,finding cracks in bridges,balanced,2,2,1,1,0,1
+challenge,cars that drive themselves,keyword,0,0,0,0,0,0
+challenge,cars that drive themselves,bm25,0,0,0,0,0,0
+challenge,cars that drive themselves,terms,0,0,0,0,0,0
+challenge,cars that drive themselves,lsa,0,0,0,0,0,0
+challenge,cars that drive themselves,hybrid,0,0,0,0,0,0
+challenge,cars that drive themselves,abstract,0,0,0,0,0,0
+challenge,cars that drive themselves,e5,0,0,0,0,0,0
+challenge,cars that drive themselves,fusion,0,0,0,0,0,0
+challenge,cars that drive themselves,semantic,0,0,0,0,0,0
+challenge,cars that drive themselves,balanced,0,0,0,0,0,0
+challenge,getting energy out of ocean waves,keyword,0,0,0,0,0,0
+challenge,getting energy out of ocean waves,bm25,0,0,0,0,0,0
+challenge,getting energy out of ocean waves,terms,0,0,0,0,0,0
+challenge,getting energy out of ocean waves,lsa,0,0,0,0,0,0
+challenge,getting energy out of ocean waves,hybrid,0,0,0,0,0,0
+challenge,getting energy out of ocean waves,abstract,0,0,0,0,0,0
+challenge,getting energy out of ocean waves,e5,0,0,0,0,0,0
+challenge,getting energy out of ocean waves,fusion,0,0,0,0,0,0
+challenge,getting energy out of ocean waves,semantic,2,2,1,1,0,1
+challenge,getting energy out of ocean waves,balanced,2,2,1,1,0,1
+challenge,how to stop metal from rusting,keyword,0,0,0,0,0,0
+challenge,how to stop metal from rusting,bm25,0,0,0,0,0,0
+challenge,how to stop metal from rusting,terms,0,0,0,0,0,0
+challenge,how to stop metal from rusting,lsa,0,0,0,0,0,0
+challenge,how to stop metal from rusting,hybrid,0,0,0,0,0,0
+challenge,how to stop metal from rusting,abstract,0,0,0,0,0,0
+challenge,how to stop metal from rusting,e5,0,0,0,0,0,0
+challenge,how to stop metal from rusting,fusion,0,0,0,0,0,0
+challenge,how to stop metal from rusting,semantic,0,0,0,0,0,0
+challenge,how to stop metal from rusting,balanced,0,0,0,0,0,0
+challenge,storing power in rechargeable cells,keyword,0,0,0,0,0,0
+challenge,storing power in rechargeable cells,bm25,0,0,0,0,0,0
+challenge,storing power in rechargeable cells,terms,0,0,0,0,0,0
+challenge,storing power in rechargeable cells,lsa,0,0,0,0,0,0
+challenge,storing power in rechargeable cells,hybrid,0,0,0,0,0,0
+challenge,storing power in rechargeable cells,abstract,0,0,0,0,0,0
+challenge,storing power in rechargeable cells,e5,0,0,0,0,0,0
+challenge,storing power in rechargeable cells,fusion,0,0,0,0,0,0
+challenge,storing power in rechargeable cells,semantic,5,5,3,1,0,1
+challenge,storing power in rechargeable cells,balanced,5,5,3,1,0,1
+challenge,how well can a person sleep at night,keyword,0,0,0,0,0,0
+challenge,how well can a person sleep at night,bm25,0,0,0,0,0,0
+challenge,how well can a person sleep at night,terms,0,0,0,0,0,0
+challenge,how well can a person sleep at night,lsa,0,0,0,0,0,0
+challenge,how well can a person sleep at night,hybrid,0,0,0,0,0,0
+challenge,how well can a person sleep at night,abstract,0,0,0,0,0,0
+challenge,how well can a person sleep at night,e5,0,0,0,0,0,0
+challenge,how well can a person sleep at night,fusion,0,0,0,0,0,0
+challenge,how well can a person sleep at night,semantic,5,2,2,1,0,0
+challenge,how well can a person sleep at night,balanced,5,2,2,1,0,0
+challenge,tiny plastic particles in rivers,keyword,0,0,0,0,0,0
+challenge,tiny plastic particles in rivers,bm25,0,0,0,0,0,0
+challenge,tiny plastic particles in rivers,terms,0,0,0,0,0,0
+challenge,tiny plastic particles in rivers,lsa,0,0,0,0,0,0
+challenge,tiny plastic particles in rivers,hybrid,0,0,0,0,0,0
+challenge,tiny plastic particles in rivers,abstract,0,0,0,0,0,0
+challenge,tiny plastic particles in rivers,e5,0,0,0,0,0,0
+challenge,tiny plastic particles in rivers,fusion,0,0,0,0,0,0
+challenge,tiny plastic particles in rivers,semantic,5,1,1,1,0,1
+challenge,tiny plastic particles in rivers,balanced,5,1,1,1,0,1
+challenge,machines that spot tumours in scans,keyword,0,0,0,0,0,0
+challenge,machines that spot tumours in scans,bm25,0,0,0,0,0,0
+challenge,machines that spot tumours in scans,terms,0,0,0,0,0,0
+challenge,machines that spot tumours in scans,lsa,0,0,0,0,0,0
+challenge,machines that spot tumours in scans,hybrid,0,0,0,0,0,0
+challenge,machines that spot tumours in scans,abstract,0,0,0,0,0,0
+challenge,machines that spot tumours in scans,e5,0,0,0,0,0,0
+challenge,machines that spot tumours in scans,fusion,0,0,0,0,0,0
+challenge,machines that spot tumours in scans,semantic,5,1,1,1,0,0
+challenge,machines that spot tumours in scans,balanced,5,1,1,1,0,0
+challenge,recognising human feelings from faces,keyword,0,0,0,0,0,0
+challenge,recognising human feelings from faces,bm25,0,0,0,0,0,0
+challenge,recognising human feelings from faces,terms,0,0,0,0,0,0
+challenge,recognising human feelings from faces,lsa,0,0,0,0,0,0
+challenge,recognising human feelings from faces,hybrid,0,0,0,0,0,0
+challenge,recognising human feelings from faces,abstract,0,0,0,0,0,0
+challenge,recognising human feelings from faces,e5,0,0,0,0,0,0
+challenge,recognising human feelings from faces,fusion,0,0,0,0,0,0
+challenge,recognising human feelings from faces,semantic,5,3,2,1,1,0
+challenge,recognising human feelings from faces,balanced,5,3,2,1,1,0
+challenge,how healthy is our city air,keyword,0,0,0,0,0,0
+challenge,how healthy is our city air,bm25,0,0,0,0,0,0
+challenge,how healthy is our city air,terms,0,0,0,0,0,0
+challenge,how healthy is our city air,lsa,0,0,0,0,0,0
+challenge,how healthy is our city air,hybrid,0,0,0,0,0,0
+challenge,how healthy is our city air,abstract,0,0,0,0,0,0
+challenge,how healthy is our city air,e5,0,0,0,0,0,0
+challenge,how healthy is our city air,fusion,0,0,0,0,0,0
+challenge,how healthy is our city air,semantic,2,2,1,1,0,1
+challenge,how healthy is our city air,balanced,2,2,1,1,0,1
+challenge,counting people in a crowd,keyword,0,0,0,0,0,0
+challenge,counting people in a crowd,bm25,0,0,0,0,0,0
+challenge,counting people in a crowd,terms,0,0,0,0,0,0
+challenge,counting people in a crowd,lsa,0,0,0,0,0,0
+challenge,counting people in a crowd,hybrid,0,0,0,0,0,0
+challenge,counting people in a crowd,abstract,0,0,0,0,0,0
+challenge,counting people in a crowd,e5,0,0,0,0,0,0
+challenge,counting people in a crowd,fusion,0,0,0,0,0,0
+challenge,counting people in a crowd,semantic,0,0,0,0,0,0
+challenge,counting people in a crowd,balanced,0,0,0,0,0,0
+challenge,making fuel by splitting water,keyword,0,0,0,0,0,0
+challenge,making fuel by splitting water,bm25,0,0,0,0,0,0
+challenge,making fuel by splitting water,terms,0,0,0,0,0,0
+challenge,making fuel by splitting water,lsa,0,0,0,0,0,0
+challenge,making fuel by splitting water,hybrid,0,0,0,0,0,0
+challenge,making fuel by splitting water,abstract,0,0,0,0,0,0
+challenge,making fuel by splitting water,e5,0,0,0,0,0,0
+challenge,making fuel by splitting water,fusion,0,0,0,0,0,0
+challenge,making fuel by splitting water,semantic,2,2,1,1,0,1
+challenge,making fuel by splitting water,balanced,2,2,1,1,0,1
+challenge,when will a landslide happen,keyword,0,0,0,0,0,0
+challenge,when will a landslide happen,bm25,0,0,0,0,0,0
+challenge,when will a landslide happen,terms,0,0,0,0,0,0
+challenge,when will a landslide happen,lsa,0,0,0,0,0,0
+challenge,when will a landslide happen,hybrid,0,0,0,0,0,0
+challenge,when will a landslide happen,abstract,0,0,0,0,0,0
+challenge,when will a landslide happen,e5,0,0,0,0,0,0
+challenge,when will a landslide happen,fusion,0,0,0,0,0,0
+challenge,when will a landslide happen,semantic,2,2,1,1,0,1
+challenge,when will a landslide happen,balanced,2,2,1,1,0,1
+challenge,machines learning without sharing private data,keyword,0,0,0,0,0,0
+challenge,machines learning without sharing private data,bm25,0,0,0,0,0,0
+challenge,machines learning without sharing private data,terms,0,0,0,0,0,0
+challenge,machines learning without sharing private data,lsa,0,0,0,0,0,0
+challenge,machines learning without sharing private data,hybrid,0,0,0,0,0,0
+challenge,machines learning without sharing private data,abstract,0,0,0,0,0,0
+challenge,machines learning without sharing private data,e5,0,0,0,0,0,0
+challenge,machines learning without sharing private data,fusion,0,0,0,0,0,0
+challenge,machines learning without sharing private data,semantic,5,3,2,1,0,1
+challenge,machines learning without sharing private data,balanced,5,3,2,1,0,1
+challenge,cleaning sewage before it reaches rivers,keyword,0,0,0,0,0,0
+challenge,cleaning sewage before it reaches rivers,bm25,0,0,0,0,0,0
+challenge,cleaning sewage before it reaches rivers,terms,0,0,0,0,0,0
+challenge,cleaning sewage before it reaches rivers,lsa,0,0,0,0,0,0
+challenge,cleaning sewage before it reaches rivers,hybrid,0,0,0,0,0,0
+challenge,cleaning sewage before it reaches rivers,abstract,0,0,0,0,0,0
+challenge,cleaning sewage before it reaches rivers,e5,0,0,0,0,0,0
+challenge,cleaning sewage before it reaches rivers,fusion,0,0,0,0,0,0
+challenge,cleaning sewage before it reaches rivers,semantic,0,0,0,0,0,0
+challenge,cleaning sewage before it reaches rivers,balanced,0,0,0,0,0,0
+challenge,using flying robots to monitor crops,keyword,0,0,0,0,0,0
+challenge,using flying robots to monitor crops,bm25,0,0,0,0,0,0
+challenge,using flying robots to monitor crops,terms,0,0,0,0,0,0
+challenge,using flying robots to monitor crops,lsa,0,0,0,0,0,0
+challenge,using flying robots to monitor crops,hybrid,0,0,0,0,0,0
+challenge,using flying robots to monitor crops,abstract,0,0,0,0,0,0
+challenge,using flying robots to monitor crops,e5,0,0,0,0,0,0
+challenge,using flying robots to monitor crops,fusion,0,0,0,0,0,0
+challenge,using flying robots to monitor crops,semantic,5,2,2,1,1,1
+challenge,using flying robots to monitor crops,balanced,5,2,2,1,1,1
+noise,qzxvbnm pwqyzf,keyword,0,0,0,0,0,0
+noise,qzxvbnm pwqyzf,bm25,0,0,0,0,0,0
+noise,qzxvbnm pwqyzf,terms,0,0,0,0,0,0
+noise,qzxvbnm pwqyzf,lsa,0,0,0,0,0,0
+noise,qzxvbnm pwqyzf,hybrid,0,0,0,0,0,0
+noise,qzxvbnm pwqyzf,abstract,0,0,0,0,0,0
+noise,qzxvbnm pwqyzf,e5,0,0,0,0,0,0
+noise,qzxvbnm pwqyzf,fusion,0,0,0,0,0,0
+noise,qzxvbnm pwqyzf,semantic,0,0,0,0,0,0
+noise,qzxvbnm pwqyzf,balanced,0,0,0,0,0,0
+noise,walking castles on Saturn,keyword,0,0,0,0,0,0
+noise,walking castles on Saturn,bm25,0,0,0,0,0,0
+noise,walking castles on Saturn,terms,0,0,0,0,0,0
+noise,walking castles on Saturn,lsa,0,0,0,0,0,0
+noise,walking castles on Saturn,hybrid,0,0,0,0,0,0
+noise,walking castles on Saturn,abstract,0,0,0,0,0,0
+noise,walking castles on Saturn,e5,0,0,0,0,0,0
+noise,walking castles on Saturn,fusion,0,0,0,0,0,0
+noise,walking castles on Saturn,semantic,0,0,0,0,0,0
+noise,walking castles on Saturn,balanced,0,0,0,0,0,0
+noise,lunar penguin law,keyword,0,0,0,0,0,0
+noise,lunar penguin law,bm25,0,0,0,0,0,0
+noise,lunar penguin law,terms,0,0,0,0,0,0
+noise,lunar penguin law,lsa,0,0,0,0,0,0
+noise,lunar penguin law,hybrid,0,0,0,0,0,0
+noise,lunar penguin law,abstract,0,0,0,0,0,0
+noise,lunar penguin law,e5,0,0,0,0,0,0
+noise,lunar penguin law,fusion,0,0,0,0,0,0
+noise,lunar penguin law,semantic,0,0,0,0,0,0
+noise,lunar penguin law,balanced,0,0,0,0,0,0
+noise,unicorn based calendar engines,keyword,0,0,0,0,0,0
+noise,unicorn based calendar engines,bm25,0,0,0,0,0,0
+noise,unicorn based calendar engines,terms,0,0,0,0,0,0
+noise,unicorn based calendar engines,lsa,0,0,0,0,0,0
+noise,unicorn based calendar engines,hybrid,0,0,0,0,0,0
+noise,unicorn based calendar engines,abstract,0,0,0,0,0,0
+noise,unicorn based calendar engines,e5,0,0,0,0,0,0
+noise,unicorn based calendar engines,fusion,0,0,0,0,0,0
+noise,unicorn based calendar engines,semantic,0,0,0,0,0,0
+noise,unicorn based calendar engines,balanced,0,0,0,0,0,0
+noise,ancient Roman smartphone chargers,keyword,0,0,0,0,0,0
+noise,ancient Roman smartphone chargers,bm25,0,0,0,0,0,0
+noise,ancient Roman smartphone chargers,terms,0,0,0,0,0,0
+noise,ancient Roman smartphone chargers,lsa,0,0,0,0,0,0
+noise,ancient Roman smartphone chargers,hybrid,0,0,0,0,0,0
+noise,ancient Roman smartphone chargers,abstract,0,0,0,0,0,0
+noise,ancient Roman smartphone chargers,e5,0,0,0,0,0,0
+noise,ancient Roman smartphone chargers,fusion,0,0,0,0,0,0
+noise,ancient Roman smartphone chargers,semantic,0,0,0,0,0,0
+noise,ancient Roman smartphone chargers,balanced,0,0,0,0,0,0
+noise,invisible piano mortgages,keyword,0,0,0,0,0,0
+noise,invisible piano mortgages,bm25,0,0,0,0,0,0
+noise,invisible piano mortgages,terms,0,0,0,0,0,0
+noise,invisible piano mortgages,lsa,0,0,0,0,0,0
+noise,invisible piano mortgages,hybrid,0,0,0,0,0,0
+noise,invisible piano mortgages,abstract,0,0,0,0,0,0
+noise,invisible piano mortgages,e5,0,0,0,0,0,0
+noise,invisible piano mortgages,fusion,0,0,0,0,0,0
+noise,invisible piano mortgages,semantic,0,0,0,0,0,0
+noise,invisible piano mortgages,balanced,0,0,0,0,0,0
+noise,telepathic spreadsheet murals,keyword,0,0,0,0,0,0
+noise,telepathic spreadsheet murals,bm25,0,0,0,0,0,0
+noise,telepathic spreadsheet murals,terms,0,0,0,0,0,0
+noise,telepathic spreadsheet murals,lsa,0,0,0,0,0,0
+noise,telepathic spreadsheet murals,hybrid,0,0,0,0,0,0
+noise,telepathic spreadsheet murals,abstract,0,0,0,0,0,0
+noise,telepathic spreadsheet murals,e5,0,0,0,0,0,0
+noise,telepathic spreadsheet murals,fusion,0,0,0,0,0,0
+noise,telepathic spreadsheet murals,semantic,0,0,0,0,0,0
+noise,telepathic spreadsheet murals,balanced,0,0,0,0,0,0
+noise,dragon powered calculators,keyword,0,0,0,0,0,0
+noise,dragon powered calculators,bm25,0,0,0,0,0,0
+noise,dragon powered calculators,terms,0,0,0,0,0,0
+noise,dragon powered calculators,lsa,0,0,0,0,0,0
+noise,dragon powered calculators,hybrid,0,0,0,0,0,0
+noise,dragon powered calculators,abstract,0,0,0,0,0,0
+noise,dragon powered calculators,e5,0,0,0,0,0,0
+noise,dragon powered calculators,fusion,0,0,0,0,0,0
+noise,dragon powered calculators,semantic,0,0,0,0,0,0
+noise,dragon powered calculators,balanced,0,0,0,0,0,0
