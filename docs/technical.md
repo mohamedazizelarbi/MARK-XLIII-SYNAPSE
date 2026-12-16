@@ -1,4 +1,10 @@
-# SYNAPSE · Technical report
+# SYNAPSE · Technical overview
+
+**[Read the full technical report (PDF, 15 pages)](../portfolio/SYNAPSE-Technical-Report.pdf)**
+
+Mohamed Aziz El Arbi · ESEN · 16 December 2026
+
+Pages 3–5 describe the catalogue and ranking methods. Pages 6–7 explain the choice of E5-small-v2 and compare it with multilingual E5 and a MiniLM reranker. Pages 8–12 cover evaluation, similarity scores and missed results. Pages 13–15 include a worked example, CPU timings, reproduction steps and references.
 
 ## Problem and design
 
@@ -22,7 +28,28 @@ The English encoder runs locally through ONNX Runtime. The project used pretrain
 
 Balanced adds one contribution per ranked list using `weight / (60 + rank)`, counting from rank one. The E5 weight is 1.0 and each text list receives 0.55. Both new modes prioritise distinct lead papers before additional co-authors. A score is meaningful only within its own method and request.
 
-## Repeat the engineering check
+## Results across ten search options
+
+The report compares ten options on [the public snapshot](../snapshot/manifest.json). A request counts once if the lead publication for at least one of the first five researchers matches a predefined title rule. The 30 standard requests comprise ten direct topics, ten abbreviations and ten short briefs. The 16 paraphrases deliberately avoid common title wording.
+
+| Search option | Standard requests covered | Paraphrases covered |
+|---|---:|---:|
+| Strict TF-IDF | 23/30 | 0/16 |
+| Strict BM25 | 23/30 | 0/16 |
+| Strict expanded terms | 27/30 | 0/16 |
+| Strict LSA | 23/30 | 0/16 |
+| Strict TF-IDF + LSA | 23/30 | 0/16 |
+| Strict abstract terms | 23/30 | 0/16 |
+| Strict filtered E5 | 24/30 | 0/16 |
+| Strict BM25 + E5 | 24/30 | 0/16 |
+| Semantic E5 | 20/30 | 12/16 |
+| Balanced | 27/30 | 12/16 |
+
+Filtered E5 and Semantic E5 use the same pretrained encoder. The Strict title rule excluded every paraphrase. Semantic E5 could surface papers without a shared keyword, although its score thresholds still withheld four lists. Independent human evaluation is on hold.
+
+## Repeat the built-in check
+
+The built-in command replays five options on the paraphrases and controls. The wider comparison on page 9 was run separately.
 
 Run `python run.py --check`, then `python run.py --offline --evaluate`. The second command reads the [authored probes](../engineering/6b_probes.json) separately from retrieval. For each challenge query, it checks whether at least one of the first five researchers has a lead title matching the prewritten topic expression. It also counts eight intentionally implausible controls.
 
@@ -34,7 +61,7 @@ Run `python run.py --check`, then `python run.py --offline --evaluate`. The seco
 | Semantic E5 | 12/16 | 27/45 | 0/8 |
 | Balanced | 12/16 | 27/45 | 0/8 |
 
-These paraphrases deliberately avoid common title wording. For two queries, a passing title had no shared topic words under the token rules. The checks can accept weak evidence. A paper on cracks in pavement can pass the expression for bridge cracks. Repeated co-authors can share a title. No independent assessors rated researcher suitability. The results cannot be read as general accuracy.
+For two queries, a passing title had no shared topic words under the token rules. The checks can accept weak evidence. A paper on cracks in pavement can pass the expression for bridge cracks. Several coauthors can share a lead title. These results measure title coverage and cannot establish researcher suitability.
 
 ## Reproduction boundary
 

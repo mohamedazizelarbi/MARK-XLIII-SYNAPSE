@@ -21,4 +21,4 @@ On 16 deliberately paraphrased requests, Semantic E5 and Balanced each retrieved
 
 [Run SYNAPSE](../README.md) and select **Try E5 · Drinking water from the sea**. Compare the strict result with the [paper on seawater evaporation](https://doi.org/10.1002/solr.70450). Check the evidence before contacting an author.
 
-[Technical report](technical.md) · [Data and credits](data.md) · [Résumé en français](../reports/resume_fr.md)
+[Technical report (PDF, 15 pages)](../portfolio/SYNAPSE-Technical-Report.pdf) · [Technical overview](technical.md) · [Data and credits](data.md)
