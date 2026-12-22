@@ -1,4 +1,4 @@
-# SYNAPSE
+# MARK XLII — SYNAPSE
 ### From a Tunisian research question to a South Korean research partner
 
 **Mohamed Aziz El Arbi · Business Information Systems · ESEN**
