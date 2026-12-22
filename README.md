@@ -1,6 +1,15 @@
 # MARK XLII — SYNAPSE
 
-**Discover research partners in South Korea from a research question in Tunisia.**
+**Discover research partners between Tunisia and South Korea.**
+
+| Edition | Search for | Launch |
+|---|---|---|
+| SYNAPSE | Researchers in South Korea, using English | `python run.py` |
+| [SYNAPSE · IEUM (이음)](ieum/README.md) · experimental | Researchers in Tunisia, using Korean or English | `python run.py --ieum` |
+
+**한국어로 튀니지 연구자를 찾으려면 [IEUM 설치 안내](ieum/README.md)를 참고하세요.** Windows users can also open **IEUM.cmd**. The optional edition uses NLLB for non-commercial research. Its first launch downloads additional pretrained models.
+
+## Original English edition
 
 Search 11,305 screened OpenAlex researcher profiles and 19,528 publication titles from 2021–2023 and 2026. Compare candidates, inspect their papers and save a shortlist. You do not need a publication history, an OpenAlex key or a GPU.
 

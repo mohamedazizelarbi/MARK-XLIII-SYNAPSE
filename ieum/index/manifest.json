@@ -1,0 +1,14 @@
+{
+  "version": "8.6C preview",
+  "catalogue": "efefa69e9fff5563",
+  "profiles": 6125,
+  "works": 24107,
+  "abstracts": 13771,
+  "files": {
+    "catalogue.json.gz": "3bb00d4908410e3f3935eb766078dcd0a1864210fdf8426656d6f80fc43cd421",
+    "columns.json.gz": "ef9813f1dcec7f9bc4ecee356f5543de6365a6e300007034bb47eba135ab4b1d",
+    "weights.npz": "4f91293c38bd7fc30f1f1c460459541df7d87281ca5de5bda51d32f792041483",
+    "en.npy": "e9d29efbce0653393f98847fa10017b66ef09cafa0a56ac41346c322831c77ed",
+    "small.npy": "18b9a8cea18d2609377a124af96ad4b4649650478fa2d6c89ed00074eedee179"
+  }
+}

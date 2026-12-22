@@ -169,13 +169,13 @@
  }
  function updateFlights(){
   button.setAttribute('aria-pressed',String(pinned));
-  button.title=pinned?'Release flight preview':'Show flights in both directions';
+  button.title=document.documentElement.lang==='ko'?(pinned?'항공편 미리보기 해제':'양방향 항공편 표시'):(pinned?'Release flight preview':'Show flights in both directions');
   if(paused){amount=Number(active());paint()}
  }
  function setPaused(value){
   paused=value;
   motion.classList.toggle('paused',paused);
-  motion.title=(paused?'Play':'Pause')+' globe animation';
+  motion.title=document.documentElement.lang==='ko'?(paused?'지구본 애니메이션 재생':'지구본 애니메이션 일시 정지'):(paused?'Play':'Pause')+' globe animation';
   motion.setAttribute('aria-label',motion.title);
   sync();
  }
@@ -195,5 +195,6 @@
   ctx.setTransform(canvas.width/590,0,0,canvas.height/342,0,0);paint();
  }).observe(button);
  button.disabled=false;motion.hidden=false;
- setPaused(paused);
+ document.addEventListener('synapse-language',()=>{updateFlights();setPaused(paused)});
+ updateFlights();setPaused(paused);
 })();

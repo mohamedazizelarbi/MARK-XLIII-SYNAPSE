@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MARK XLII — SYNAPSE · IEUM · 튀니지 연구자 검색</title>
+<link rel="icon" href="/ui/synapse.svg"><link rel="stylesheet" href="/ui/app.css"><link rel="stylesheet" href="/ui/tn.css">
+<script defer src="/ui/tn.js"></script><script defer src="/ui/flight.js"></script></head>
+<body class="tn">
+<header><div class="wrap top">
+<a class="brand" href="#discover"><img src="/ui/synapse.svg" width="38" height="38" alt="">SYNAPSE · IEUM</a>
+<nav><a href="#discover" id="explore"></a><a href="#shortlist" id="saved"></a><a href="#compare" id="compare"></a></nav>
+<div class="right"><button id="lang">English</button><button id="help"></button></div>
+</div></header>
+<main id="main">
+<section id="discovery"><div class="wrap hero"><div class="intro">
+<div class="destination"><span id="target"></span><strong id="country"></strong><a href="/" id="other"></a></div>
+<h1 id="heroTitle"></h1><p id="sub"></p>
+<form id="form" role="search"><div class="input"><input id="query" type="search" required maxlength="240" autocomplete="off"></div>
+<button id="go" class="primary"></button></form>
+<div id="examples" class="line"></div>
+</div>{{art}}</div></section>
+<div class="wrap tnwork">
+<div id="review" hidden><div class="line"><label for="correction" id="label"></label><span id="route"></span></div>
+<form id="revise"><div class="input"><input id="correction" type="search" lang="en" maxlength="400" required></div><button class="primary" id="apply"></button></form></div>
+<div class="line" id="searchActions"></div>
+<div class="line"><h2 id="heading"></h2><div class="line" id="export"></div></div>
+<p id="status" role="status"></p><div id="list"></div>
+</div></main>
+<footer class="wrap" id="foot"></footer>
+<dialog id="info"><button id="close" autofocus></button><h2 id="infoTitle"></h2><p id="infoBody"></p></dialog>
+</body></html>

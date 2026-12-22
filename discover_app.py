@@ -74,10 +74,14 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_GET(self):
         if self.headers.get('Host')!=self.server.address:return self.send(404,b'')
+        if self.server.tn and self.path in self.server.tn.paths:
+            kind,body=self.server.tn.page(self.path)
+            return self.send(200,body,kind)
         if self.path in ASSETS:
             return self.send(200,(ROOT/self.path[1:]).read_bytes(),ASSETS[self.path])
         if self.path!='/':return self.send(404,b'')
         html=(ROOT/'discover.html').read_text(encoding='utf8')
+        if self.server.tn:html=self.server.tn.enable(html)
         html=html.replace('{{count}}',format(len(self.server.labels),',')).replace('{{years}}',self.server.years)
         self.send(200,html.encode(),'text/html')
 
@@ -93,7 +97,12 @@ class Handler(BaseHTTPRequestHandler):
             if forbidden:return self.send(403,b'')
             data=json.loads(body)
             if not isinstance(data,dict):raise ValueError
-            result=find(self.server.engine,self.server.labels,data['query'],data['method'],data.get('limit',10))
+            target=data.get('destination','KR')
+            if target=='TN' and self.server.tn:
+                result=self.server.tn.search(data)
+            elif target=='KR':
+                result=find(self.server.engine,self.server.labels,data['query'],data['method'],data.get('limit',10))
+            else:raise ValueError
         except (ValueError,TypeError,KeyError):
             if forbidden:return self.send(403,b'')
             return self.send(400,b'Invalid query')
@@ -113,6 +122,7 @@ def server(candidate=False,port=0,public=False):
         engine.postings=postings(engine.titles)
         labels=names()
     http=HTTPServer(('127.0.0.1',port),Handler)
+    http.tn=None
     http.engine=engine
     http.labels=labels
     http.years='2021–2023 and 2026' if expanded else '2021–2023'

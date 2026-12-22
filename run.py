@@ -34,6 +34,7 @@ def bootstrap(offline):
 def main():
     parser = argparse.ArgumentParser(description='SYNAPSE research partner discovery')
     parser.add_argument('--offline', action='store_true', help='Do not install or download anything')
+    parser.add_argument("--ieum", action="store_true", help="Enable Korean and English discovery in Tunisia")
     tasks = parser.add_mutually_exclusive_group()
     tasks.add_argument('--check', action='store_true', help='Test every search option and exit')
     tasks.add_argument('--evaluate', action='store_true', help='Replay the public paraphrase and noise probes')
@@ -42,6 +43,8 @@ def main():
     parser.add_argument('--no-browser', action='store_true', help='Run without opening a browser')
     parser.add_argument('--ready', action='store_true', help=argparse.SUPPRESS)
     args = parser.parse_args()
+    if args.ieum and (args.evaluate or args.benchmark or args.timings):
+        parser.error('The published benchmark commands apply to the English edition. Use --ieum --check.')
     if not args.ready:
         if sys.version_info[:2] != (3, 13):
             raise RuntimeError('Use 64-bit Python 3.13 for the pinned environment.')
@@ -51,7 +54,11 @@ def main():
     setup(download=not args.offline)
     from discover_app import launch, threadpool_limits
     with threadpool_limits(limits=1):
-        if args.check:
+        if args.ieum:
+            from ieum import assets, app
+            assets.setup(download=not args.offline)
+            app.start(check=args.check, open_browser=not args.no_browser)
+        elif args.check:
             from test_release import smoke
             smoke()
         elif args.evaluate:

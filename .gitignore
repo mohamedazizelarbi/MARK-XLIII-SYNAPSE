@@ -11,3 +11,4 @@ __pycache__/
 # Exports include the saved search and identifiable publication evidence.
 SYNAPSE-shortlist*.csv
 SYNAPSE-shortlist*.pdf
+SYNAPSE-TN-*.csv

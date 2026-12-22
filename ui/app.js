@@ -466,4 +466,14 @@ document.querySelectorAll('#modes button').forEach(b=>b.onclick=()=>{
 });
 document.querySelectorAll('#suggest button').forEach(b=>b.onclick=()=>run(b.textContent));
 $('demoE5').onclick=()=>{selectMode('semantic');run('making drinking water from the sea')};
+if(document.querySelector('.destination')){
+ try{
+  const [last,method,selection]=JSON.parse(sessionStorage.getItem('synapse.tab.KR')||'[]');
+  if(typeof last==='string'&&last.trim()&&last.length<=500&&['strict','balanced','semantic'].includes(selection)){
+   $('query').value=last;
+   if([...$('method').options].some(o=>o.value===method))$('method').value=method;
+   selectMode(selection);
+  }
+ }catch{}
+}
 restore();navigate();
