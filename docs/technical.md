@@ -2,7 +2,7 @@
 
 **[Read the full technical report (PDF, 21 pages)](../portfolio/SYNAPSE-Technical-Report.pdf)**
 
-Mohamed Aziz El Arbi · ESEN · 23 December 2026
+Mohamed Aziz El Arbi · 23 December 2026
 
 Pages 16–21 cover the [IEUM Korean edition](../README.ko.md), including a Korean summary, source screening, neural retrieval, evidence depth, paired results and failure analysis. See the [replay and underlying data](../ieum/evaluation/README.md).
 
