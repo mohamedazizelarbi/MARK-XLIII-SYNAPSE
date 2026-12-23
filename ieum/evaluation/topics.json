@@ -1,0 +1,324 @@
+{
+  "topics": [
+    {
+      "field": "water",
+      "ko": "지하수의 화학적 특성 분석",
+      "en": "hydrochemical characterisation of groundwater",
+      "required": [
+        "ground ?waters?|aquifers?|eaux? souterraines?|nappes?|المياه الجوفية",
+        "hydrochem\\w*|hydrochim\\w*|geochem\\w*|chemical composition|chemical character\\w*|water chemistry|physico ?chemical|الكيميائية"
+      ]
+    },
+    {
+      "field": "water",
+      "ko": "공장 폐수를 생물학적으로 처리하는 방법",
+      "en": "biological treatment of industrial wastewater",
+      "required": [
+        "waste ?waters?|effluents?|eaux usees|مياه الصرف",
+        "industr\\w*|factor(?:y|ies)|textile\\w*|tannery|mill|الصناعية",
+        "biological treatment|biodegrad\\w*|bioreactor\\w*|bioremediat\\w*|activated sludge|microbi\\w*|bacteri\\w*|biologique\\w*|المعالجة البيولوجية"
+      ]
+    },
+    {
+      "field": "water",
+      "ko": "유역의 강우 유출 모델링",
+      "en": "rainfall runoff modelling in a catchment",
+      "required": [
+        "rainfall|precipitation\\w*|pluie\\w*|الأمطار",
+        "run ?off|stream ?flow|debit\\w*|ruissellement|الجريان",
+        "model\\w*|simulat\\w*|نمذجة"
+      ]
+    },
+    {
+      "field": "water",
+      "ko": "정수용 역삼투막이 오염되는 원인",
+      "en": "fouling of reverse osmosis membranes",
+      "required": [
+        "reverse osmosis|ro membrane\\w*|osmose inverse|التناضح العكسي",
+        "foul\\w*|scaling|colmatage|تلوث الأغشية"
+      ]
+    },
+    {
+      "field": "water",
+      "ko": "호수와 저수지의 부영양화",
+      "en": "eutrophication in lakes or reservoirs",
+      "required": [
+        "lake\\w*|reservoir\\w*|lagoon\\w*|lacs?|barrage\\w*|بحيرات",
+        "eutroph\\w*|trophic state|algal bloom\\w*|التخثث"
+      ]
+    },
+    {
+      "field": "agriculture",
+      "ko": "밀 품종의 유전적 차이",
+      "en": "genetic variation among wheat varieties",
+      "required": [
+        "wheat|triticum|ble|القمح",
+        "genetic\\w*|genotyp\\w*|microsatellite\\w*|molecular markers?|genetique\\w*|الوراثي",
+        "divers\\w*|variab\\w*|variation\\w*|variet\\w*|cultivar\\w*|polymorph\\w*|تنوع"
+      ]
+    },
+    {
+      "field": "agriculture",
+      "ko": "식물 추출물의 항산화 효과를 연구하는 사람을 찾습니다",
+      "en": "antioxidant activity of plant extracts",
+      "required": [
+        "antioxid\\w*|antioxyd\\w*|radical scavenging|مضاد للأكسدة",
+        "extract\\w*|extrait\\w*|مستخلص",
+        "plant\\w*|leaf|leaves|roots?|fruit\\w*|herb\\w*|seed\\w*|flower\\w*|plante\\w*|نبات"
+      ]
+    },
+    {
+      "field": "agriculture",
+      "ko": "감귤류에 발생하는 곰팡이병",
+      "en": "fungal diseases in citrus crops",
+      "required": [
+        "citrus|oranges?|lemons?|agrumes?|الحمضيات",
+        "fungal|fungi|mould\\w*|mold\\w*|penicillium|alternaria|fusarium|champignon\\w*|فطر"
+      ]
+    },
+    {
+      "field": "agriculture",
+      "ko": "토양에 퇴비를 주면 작물이 더 잘 자랄까요",
+      "en": "compost application and plant growth",
+      "required": [
+        "compost\\w*|السماد العضوي",
+        "growth|plant development|biomass|crop yield|croissance|نمو"
+      ]
+    },
+    {
+      "field": "agriculture",
+      "ko": "닭고기의 미생물 오염",
+      "en": "microbial contamination of poultry meat",
+      "required": [
+        "chicken\\w*|poultry|broiler\\w*|volaille\\w*|poulet\\w*|الدواجن",
+        "meat|carcass\\w*|viande\\w*|لحوم",
+        "microbi\\w*|bacteri\\w*|salmonella|campylobacter|escherichia|listeria|جرثومي"
+      ]
+    },
+    {
+      "field": "computing",
+      "ko": "딥러닝으로 피부 병변을 분류하는 연구",
+      "en": "deep learning for skin lesion classification",
+      "required": [
+        "skin|dermoscop\\w*|melanoma\\w*|cutane\\w*|الجلد",
+        "classif\\w*|diagnos\\w*|detect\\w*|تصنيف",
+        "deep learning|convolution\\w*|cnn\\w*|neural network\\w*|التعلم العميق"
+      ]
+    },
+    {
+      "field": "computing",
+      "ko": "아랍어를 다른 언어로 자동 번역하기",
+      "en": "Arabic machine translation",
+      "required": [
+        "arabic|arabe|العربية",
+        "machine translation|automatic translation|neural translation|statistical translation|traduction automatique|الترجمة الآلية"
+      ]
+    },
+    {
+      "field": "computing",
+      "ko": "무선 센서 네트워크의 에너지 효율적인 라우팅",
+      "en": "energy efficient routing in wireless sensor networks",
+      "required": [
+        "wireless sensor\\w*|wsns?|reseaux? de capteurs|الاستشعار اللاسلكية",
+        "routing|routage|توجيه",
+        "energ\\w*|power|lifetime|الطاقة"
+      ]
+    },
+    {
+      "field": "computing",
+      "ko": "비디오 압축 기술 H.264",
+      "en": "H.264 video compression",
+      "required": [
+        "h ?264|avc|mpeg 4 part 10",
+        "coding|codec\\w*|compression|encod\\w*|decod\\w*|codage|ضغط"
+      ]
+    },
+    {
+      "field": "computing",
+      "ko": "고객이 떠날지 예측하는 기계 학습 모델",
+      "en": "machine learning for customer churn prediction",
+      "required": [
+        "churn\\w*|customer attrition|client attrition|perte de clients|فقدان العملاء",
+        "predict\\w*|classifi\\w*|learning|apprentissage|تنبؤ"
+      ]
+    },
+    {
+      "field": "energy",
+      "ko": "일사량 예측 모델",
+      "en": "forecasting solar irradiance",
+      "required": [
+        "solar radiation|solar irradi\\w*|global horizontal irradi\\w*|solar insolation|rayonnement solaire|الإشعاع الشمسي",
+        "predict\\w*|forecast\\w*|estimat\\w*|previ\\w*|تنبؤ"
+      ]
+    },
+    {
+      "field": "energy",
+      "ko": "풍력 발전기의 고장 진단",
+      "en": "fault diagnosis in wind turbines",
+      "required": [
+        "wind turbines?|wind energy conversion|wind generators?|eolien\\w*|توربينات الرياح",
+        "fault\\w*|failure\\w*|condition monitoring|defaut\\w*|اعطال",
+        "diagn\\w*|detect\\w*|monitor\\w*|تشخيص"
+      ]
+    },
+    {
+      "field": "energy",
+      "ko": "태양열로 물을 데우는 시스템",
+      "en": "solar water heating systems",
+      "required": [
+        "solar|solaire|الشمسية",
+        "water heat\\w*|hot water|heating water|chauffe eau|eau chaude|تسخين المياه"
+      ]
+    },
+    {
+      "field": "energy",
+      "ko": "연료 전지의 전력 제어 방법",
+      "en": "power control for fuel cells",
+      "required": [
+        "fuel cells?|pemfc\\w*|pile\\w* a combustible|خلايا الوقود",
+        "power|voltage|electric\\w*|puissance|الطاقة",
+        "control\\w*|regulat\\w*|management|commande|التحكم"
+      ]
+    },
+    {
+      "field": "energy",
+      "ko": "유기 폐기물을 이용한 바이오가스 생산",
+      "en": "biogas production from organic waste",
+      "required": [
+        "biogas|bio gas|methane production|biomethane|biogaz|الغاز الحيوي",
+        "waste\\w*|residue\\w*|sludge|manure|effluent\\w*|dechets?|نفايات"
+      ]
+    },
+    {
+      "field": "health",
+      "ko": "청소년의 불안과 우울증",
+      "en": "anxiety and depression among adolescents",
+      "required": [
+        "anxi\\w*|القلق",
+        "depress\\w*|الاكتئاب",
+        "adolescent\\w*|teen\\w*|youth\\w*|young people|schoolchildren|المراهقين"
+      ]
+    },
+    {
+      "field": "health",
+      "ko": "제2형 당뇨병 환자의 신장 합병증",
+      "en": "kidney complications of type 2 diabetes",
+      "required": [
+        "type (?:2|ii) diabet\\w*|diabet\\w* (?:mellitus )?(?:type )?(?:2|ii)|t2dm|t2d|diabete de type 2|السكري من النوع الثاني",
+        "renal|kidney\\w*|nephro\\w*|albuminuria|الكلى"
+      ]
+    },
+    {
+      "field": "health",
+      "ko": "소아의 호흡기 바이러스 감염",
+      "en": "respiratory viral infections in children",
+      "required": [
+        "respiratory|respiratoire\\w*|bronchiolitis|pneumonia|التنفسي",
+        "virus\\w*|viral\\w*|influenza|rsv|الفيروسات",
+        "child\\w*|infant\\w*|pa?ediatric\\w*|enfant\\w*|nourrisson\\w*|الأطفال"
+      ]
+    },
+    {
+      "field": "health",
+      "ko": "비타민 D 결핍의 유병률",
+      "en": "prevalence of vitamin D deficiency",
+      "required": [
+        "vitamin e?d|vitamine d|25 oh d|فيتامين د",
+        "deficien\\w*|insufficien\\w*|hypovitaminosis|carence\\w*|نقص",
+        "prevalen\\w*|frequency|epidemiolog\\w*|frequence|انتشار"
+      ]
+    },
+    {
+      "field": "health",
+      "ko": "간호사의 직무 스트레스와 소진",
+      "en": "job stress and burnout in nurses",
+      "required": [
+        "nurs\\w*|infirmier\\w*|التمريض",
+        "burn ?out|epuisement professionnel|الاحتراق",
+        "stress|work\\w*|occupational|job|profession\\w*|العمل"
+      ]
+    },
+    {
+      "field": "materials",
+      "ko": "금 나노입자의 광학적 특성",
+      "en": "optical properties of gold nanoparticles",
+      "required": [
+        "gold|au|aunps?|or colloidal|الذهب",
+        "nano\\w*|aunps?|نانو",
+        "optical|plasmon\\w*|absorbance|optique\\w*|البصرية"
+      ]
+    },
+    {
+      "field": "materials",
+      "ko": "콘크리트의 압축 강도를 예측하는 방법",
+      "en": "prediction of concrete compressive strength",
+      "required": [
+        "concrete\\w*|beton\\w*|الخرسانة",
+        "compressive strength|compression strength|resistance a la compression|مقاومة الضغط",
+        "predict\\w*|estimat\\w*|model\\w*|تنبؤ"
+      ]
+    },
+    {
+      "field": "materials",
+      "ko": "고분자 복합재의 열전도율",
+      "en": "thermal conductivity of polymer composites",
+      "required": [
+        "polymer\\w*|polyethylene|polypropylene|epoxy|resin\\w*|البوليمر",
+        "\\w*composite\\w*|المركبة",
+        "thermal conductiv\\w*|conductivite thermique|الموصلية الحرارية"
+      ]
+    },
+    {
+      "field": "materials",
+      "ko": "알루미늄 합금의 미세구조",
+      "en": "microstructure of aluminium alloys",
+      "required": [
+        "alumini?um|al alloys?|al si|al mg|الألومنيوم",
+        "alloy\\w*|alliage\\w*|سبائك",
+        "microstructur\\w*|micro structur\\w*|grain size|البنية المجهرية"
+      ]
+    },
+    {
+      "field": "materials",
+      "ko": "염료 분해에 사용하는 광촉매",
+      "en": "photocatalytic degradation of dyes",
+      "required": [
+        "photocatal\\w*|photodegrad\\w*|التحفيز الضوئي",
+        "dyes?|methylene blue|methyl orange|rhodamine|colorant\\w*|الأصباغ",
+        "\\w*degrad\\w*|decolou?ri\\w*|remov\\w*|تحلل"
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "ko": "협력할 연구원을 구합니다"
+    },
+    {
+      "ko": "공동 연구를 할 수 있는 사람을 소개해 주세요"
+    },
+    {
+      "ko": "좋은 연구실이 있을까요"
+    },
+    {
+      "ko": "전문가 추천 부탁드립니다"
+    },
+    {
+      "ko": "2028 / 9999 ?!"
+    },
+    {
+      "ko": "ㅍㅍㅍ ㅡㅡ ㅌㅌ"
+    },
+    {
+      "ko": "유니콘을 위한 주차권 발급"
+    },
+    {
+      "ko": "달에 있는 놀이공원의 입장권 가격"
+    },
+    {
+      "ko": "도깨비 마을의 빵집 전화번호"
+    },
+    {
+      "ko": "구름 위 성으로 가는 엘리베이터 예약"
+    }
+  ]
+}

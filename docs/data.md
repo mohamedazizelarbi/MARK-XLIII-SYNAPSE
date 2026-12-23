@@ -1,5 +1,9 @@
 # Data and attribution
 
+## IEUM · Korean edition
+
+The [IEUM snapshot](../ieum/index/manifest.json) is separate from the original English data below. It includes public author display names, dated Tunisian affiliations and original work titles. Its unordered BM25 weights use hashed column keys. No original abstract text or token order is included. See [IEUM data and model attribution](../ieum/README.md) and the [paired test](../ieum/evaluation/README.md).
+
 ## Screened OpenAlex metadata
 
 The [catalogue](../snapshot/catalogue.json.gz) is a fixed research sample from [OpenAlex](https://openalex.org/), whose [data policy](https://help.openalex.org/access/pricing/) describes metadata reuse under CC0. See the [licence distinction](https://help.openalex.org/data/licenses/) for the underlying publications. OpenAlex identifiers and DOI links are included so that readers can inspect the sources.

@@ -4,6 +4,8 @@ The [technical report](../portfolio/SYNAPSE-Technical-Report.pdf) compares ten s
 
 [Summary CSV](reference/summary.csv) · [Per-request results](reference/results.csv) · [Original timing observations](reference/timings.csv) · [Download report evidence](../portfolio/SYNAPSE-Report-Evidence.zip)
 
+The evidence ZIP and the commands here cover the original English study on pages 1–15. For IEUM on pages 16–21, see the [Korean edition replay](../ieum/evaluation/README.md).
+
 ## Run from a fresh checkout
 
 Use 64-bit Python 3.13. The tested platform is Windows x64. Initial setup downloads the pinned dependencies, English E5 weights and tokenizer. Subsequent runs use local assets.

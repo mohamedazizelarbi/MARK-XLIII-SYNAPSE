@@ -1,8 +1,10 @@
 # MARK XLII — SYNAPSE · IEUM (이음)
 
-**한국어로 튀니지 연구자를 검색하는 실험용 버전입니다.** 이음은 한국과 튀니지 연구자를 연결한다는 의미를 담고 있습니다. 한 저장소에서 기존 영어 버전과 함께 사용할 수 있습니다.
+[한국어 안내 및 평가 결과](../README.ko.md) · [한국어 보고서](../portfolio/IEUM-KO.pdf) · [English overview](../README.md)
 
-IEUM means connection. This experimental edition lets researchers search in Korean or English for collaborators with a recorded Tunisian affiliation. It uses the selected 8.6C preview, including its requirement that a displayed result share a recognised concept with the request.
+**이음은 한국 연구자를 위한 SYNAPSE 한국어판입니다.** 이음은 한국과 튀니지 연구자를 연결한다는 의미를 담고 있습니다. 한 저장소에서 기존 영어 버전과 함께 사용할 수 있습니다.
+
+IEUM means connection. This Korean edition lets researchers search in Korean or English for collaborators with a recorded Tunisian affiliation. It uses the 8.6C search engine, including its requirement that a displayed result share a recognised concept with the request.
 
 ## 설치 및 실행 / Setup
 
@@ -42,7 +44,9 @@ The [snapshot manifest](index/manifest.json) covers 6,125 screened OpenAlex prof
 
 The fixed index supports replay of the application. Recollecting the historical OpenAlex snapshots and running the private development studies are outside this package. Domestic Tunisian papers and joint papers with both Tunisian and South Korean affiliations qualify. No 2024–2025 outcome records are included.
 
-**Experimental status.** In the latest paired 30-topic engineering comparison, this preview returned a matching title in the first five for 16 Korean and 23 English requests. Including same-paper abstract evidence gave 23 and 27 respectively. Nine of ten unrelated or malformed controls returned no suggestions. Those tests measure concept matches. Independent collaborator relevance remains unassessed. The original English benchmarks and report apply to the other search direction.
+**Evaluation.** On 30 paired topics, IEUM returned a matching title in the first five for 16 Korean and 23 English requests. Including same-paper abstract evidence gave 23 and 27 respectively. Nine of ten unrelated or malformed controls returned no suggestions. Those tests measure concept matches. Independent collaborator relevance remains unassessed. Pages 2–15 cover the original English study. Pages 16–21 cover IEUM.
+
+[Technical report, pages 16–21](../portfolio/SYNAPSE-Technical-Report.pdf) · [Paired results and scoring rules](evaluation/README.md)
 
 ## Sources and models
 

@@ -1,4 +1,4 @@
-"""Offline NLLB-200 distilled 600M. Local non-commercial experiment only."""
+"""Offline NLLB-200 distilled 600M. Local non-commercial research only."""
 import numpy as np
 import onnxruntime as ort
 from tokenizers import Tokenizer

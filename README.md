@@ -1,19 +1,27 @@
 # MARK XLII — SYNAPSE
 
+[한국어 안내 · 이음](README.ko.md) · [한국어 보고서](portfolio/IEUM-KO.pdf) · [Technical report](portfolio/SYNAPSE-Technical-Report.pdf) · [IEUM results](ieum/evaluation/README.md)
+
 **Discover research partners between Tunisia and South Korea.**
 
 | Edition | Search for | Launch |
 |---|---|---|
 | SYNAPSE | Researchers in South Korea, using English | `python run.py` |
-| [SYNAPSE · IEUM (이음)](ieum/README.md) · experimental | Researchers in Tunisia, using Korean or English | `python run.py --ieum` |
+| [SYNAPSE · IEUM (이음)](ieum/README.md) · Korean edition | Researchers in Tunisia, using Korean or English | `python run.py --ieum` |
 
-**한국어로 튀니지 연구자를 찾으려면 [IEUM 설치 안내](ieum/README.md)를 참고하세요.** Windows users can also open **IEUM.cmd**. The optional edition uses NLLB for non-commercial research. Its first launch downloads additional pretrained models.
+**한국어로 튀니지 연구자를 찾으려면 [IEUM 설치 안내](README.ko.md)를 참고하세요.** Windows users can also open **IEUM.cmd**. The Korean edition uses NLLB for non-commercial research. Its first launch downloads additional pretrained models.
+
+## IEUM · 이음
+
+Search 6,125 profiles with Tunisian affiliations in Korean or English. IEUM ranks 24,107 papers with multilingual E5, English E5 and BM25. It can also use indexed terms from 13,771 abstracts. Type **밀 품종의 유전적 차이** to compare wheat research. Check the English interpretation and the dated supporting paper before shortlisting a researcher.
+
+[English setup guide](ieum/README.md) · [한국어 사용법과 평가 결과](README.ko.md)
 
 ## Original English edition
 
 Search 11,305 screened OpenAlex researcher profiles and 19,528 publication titles from 2021–2023 and 2026. Compare candidates, inspect their papers and save a shortlist. You do not need a publication history, an OpenAlex key or a GPU.
 
-[Technical report (PDF, 15 pages)](portfolio/SYNAPSE-Technical-Report.pdf) · [Benchmarks and statistics](benchmarks/README.md) · [90-second walkthrough](portfolio/SYNAPSE-walkthrough.mp4) · [One-page PDF](portfolio/SYNAPSE-portfolio.pdf) · [Data and credits](docs/data.md)
+[Technical report (PDF, 21 pages)](portfolio/SYNAPSE-Technical-Report.pdf) · [Benchmarks and statistics](benchmarks/README.md) · [90-second walkthrough](portfolio/SYNAPSE-walkthrough.mp4) · [One-page PDF](portfolio/SYNAPSE-portfolio.pdf) · [Data and credits](docs/data.md)
 
 ![SYNAPSE search interface with the Tunis to Seoul globe and three search modes](docs/interface.png)
 
@@ -57,8 +65,8 @@ Strict keeps title-word safeguards. Semantic E5 can return related titles withou
 
 ## Reproducibility
 
-To reproduce the comparison on page 9 of the report, run `python run.py --check` once and then `python run.py --offline --benchmark`. The full check compares ten search options on 30 standard requests, 16 paraphrases and eight artificial controls. It writes fresh results to `data/benchmarks/`. See the [reference counts](benchmarks/reference/summary.csv), [per-request results](benchmarks/reference/results.csv) and [report evidence archive](portfolio/SYNAPSE-Report-Evidence.zip).
+To reproduce the comparison on page 9 of the report, run `python run.py --check` once and then `python run.py --offline --benchmark`. The full check compares ten search options on 30 standard requests, 16 paraphrases and eight artificial controls. It writes fresh results to `data/benchmarks/`. See the [reference counts](benchmarks/reference/summary.csv), [per-request results](benchmarks/reference/results.csv) and [original English study evidence archive](portfolio/SYNAPSE-Report-Evidence.zip).
 
-The portfolio release is complete and development is paused. These automated checks measure title evidence. Independent human evaluation remains on hold.
+The English comparison checks title evidence. IEUM has a [separate paired evaluation](ieum/evaluation/README.md) using titles and an additional same-paper abstract check. Independent human assessment of collaborator suitability remains on hold.
 
 The repository contains the screened catalogue, title vectors and application source. Setup rebuilds the local search index from this fixed snapshot. It does not recollect records from the live API, reproduce the earlier acquisition experiments or include private reviewer material. The [technical overview](docs/technical.md) explains which results the built-in evaluation reproduces. A [text version of the portfolio summary](docs/portfolio.md) is also available.

@@ -1,8 +1,10 @@
 # SYNAPSE · Technical overview
 
-**[Read the full technical report (PDF, 15 pages)](../portfolio/SYNAPSE-Technical-Report.pdf)**
+**[Read the full technical report (PDF, 21 pages)](../portfolio/SYNAPSE-Technical-Report.pdf)**
 
-Mohamed Aziz El Arbi · ESEN · 16 December 2026
+Mohamed Aziz El Arbi · ESEN · 23 December 2026
+
+Pages 16–21 cover the [IEUM Korean edition](../README.ko.md), including a Korean summary, source screening, neural retrieval, evidence depth, paired results and failure analysis. See the [replay and underlying data](../ieum/evaluation/README.md).
 
 Pages 3–5 describe the catalogue and ranking methods. Pages 6–7 explain the choice of E5-small-v2 and compare it with multilingual E5 and a MiniLM reranker. Pages 8–12 cover evaluation, similarity scores and missed results. Pages 13–15 include a worked example, CPU timings, reproduction steps and references.
 

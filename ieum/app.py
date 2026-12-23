@@ -1,4 +1,4 @@
-"""Optional local bilingual workspace. The original public catalogue stays independent."""
+"""IEUM Korean edition with local bilingual search. The original public catalogue stays independent."""
 import webbrowser
 from acquire import ROOT
 
@@ -9,7 +9,7 @@ class Tunisia:
         return html.replace('</head>','<link rel="stylesheet" href="/ui/tn.css"><script defer src="/ui/destination.js"></script></head>').replace(
             '<div class="intro">','''<div class="intro"><div class="destination">
             <span>Find researchers in</span><strong>South Korea</strong>
-            <a href="/tn" lang="ko">Tunisia · 한국어 검색 →</a></div>''')
+            <a href="/tn" lang="ko">IEUM · 튀니지 연구자 검색 →</a></div>''')
     def page(self,path):
         if path!='/tn':
             return ('text/css' if path.endswith('.css') else 'text/javascript'),(ROOT/path[1:]).read_bytes()

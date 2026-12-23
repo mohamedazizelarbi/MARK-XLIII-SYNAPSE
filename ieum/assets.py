@@ -1,4 +1,4 @@
-"""Pinned model downloads and integrity checks for the optional IEUM edition."""
+"""Pinned model downloads and integrity checks for the IEUM Korean edition."""
 import hashlib
 import json
 from pathlib import Path

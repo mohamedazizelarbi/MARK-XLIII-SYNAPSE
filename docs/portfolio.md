@@ -1,5 +1,5 @@
 # MARK XLII — SYNAPSE
-### From a Tunisian research question to a South Korean research partner
+### Research partner discovery between Tunisia and South Korea
 
 **Mohamed Aziz El Arbi · Business Information Systems · ESEN**
 
@@ -17,8 +17,12 @@ Historical Tunisia–South Korea co-authorship was too sparse for the proposed p
 
 On 16 deliberately paraphrased requests, Semantic E5 and Balanced each retrieved a title satisfying a predefined topic check for 12 requests. Two included a passing title with no shared topic words. A broad title match can still miss an important constraint. Independent assessors have yet to judge the suggested researchers.
 
+## IEUM · 이음
+
+I built the [Korean edition](../README.ko.md) for the reverse search. It pairs a multilingual encoder with an editable English interpretation and ranks evidence from Tunisian-affiliated researchers. On 30 paired requests, 16 Korean queries found a matching title among the first five results. Including same-paper abstracts brought that to 23. The corresponding English counts were 23 and 27. These results concern paper evidence. They cannot establish the suitability of the researchers.
+
 ## Reproduce the example
 
 [Run SYNAPSE](../README.md) and select **Try E5 · Drinking water from the sea**. Compare the strict result with the [paper on seawater evaporation](https://doi.org/10.1002/solr.70450). Check the evidence before contacting an author.
 
-[Technical report (PDF, 15 pages)](../portfolio/SYNAPSE-Technical-Report.pdf) · [Technical overview](technical.md) · [Data and credits](data.md)
+[Technical report (PDF, 21 pages)](../portfolio/SYNAPSE-Technical-Report.pdf) · [Technical overview](technical.md) · [Data and credits](data.md)

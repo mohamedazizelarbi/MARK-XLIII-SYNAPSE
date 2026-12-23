@@ -1,4 +1,4 @@
-"""8.6C preview retrieval with the evidence safeguard used in the 8.6D comparison."""
+"""IEUM 8.6C retrieval with the evidence safeguard used in the 8.6D comparison."""
 from collections import Counter, defaultdict
 from functools import lru_cache
 import hashlib, gzip, json, re

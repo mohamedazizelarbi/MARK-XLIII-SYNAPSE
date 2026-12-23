@@ -1,1 +1,1 @@
-"""MARK XLII — SYNAPSE · IEUM. Optional Korean research discovery."""
+"""MARK XLII — SYNAPSE · IEUM. Korean edition for research discovery."""
