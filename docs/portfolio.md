@@ -1,7 +1,7 @@
 # MARK XLII — SYNAPSE
 ### Research partner discovery between Tunisia and South Korea
 
-**Mohamed Aziz El Arbi · Business Information Systems · ESEN**
+**Mohamed Aziz El Arbi · Business Information Systems**
 
 A student exploring water scarcity in Tunisia might ask how to make drinking water from the sea. A research group in South Korea might publish a paper on hydrogel-based seawater evaporation. SYNAPSE helps the student find that paper and decide whether its authors are worth approaching.
 
